@@ -4717,5 +4717,144 @@
     "company": "Various",
     "createdAt": "2026-02-06T09:19:49.075Z",
     "access": "free"
+  },
+  {
+    "id": "cs-1797521540052-p23iy9h",
+    "slug": "weekly-dose-of-optimism-222",
+    "title": "Weekly Dose of Optimism #222",
+    "url": "https://www.notboring.co/p/weekly-dose-of-optimism-222",
+    "category": "platform-strategy",
+    "tags": [
+      "case study",
+      "how .* built",
+      "inside .*'s",
+      "\\$\\d+.*revenue",
+      "strategy"
+    ],
+    "description": "CellGemma, BAJAA, Kyber Galaxy, Samsung River DC, Amazon Ergo, Euler + Strategy Case + Extra Doses",
+    "datePublished": "2026-12-04",
+    "source": "Not Boring",
+    "format": "article",
+    "company": "Various",
+    "createdAt": "2026-12-17T15:32:20.053Z",
+    "access": "free"
+  },
+  {
+    "id": "cs-1797521540056-4wa4wpt",
+    "slug": "of-miracles-and-moats",
+    "title": "Of Miracles and Moats",
+    "url": "https://www.notboring.co/p/of-miracles-and-moats",
+    "category": "platform-strategy",
+    "tags": [
+      "how .* built",
+      "how .* grew",
+      "\\$\\d+.*revenue",
+      "from \\d+ to \\d+",
+      "company"
+    ],
+    "description": "Cycles, Bubbles, and the Golden Age of Consumer Surplus",
+    "datePublished": "2026-11-11",
+    "source": "Not Boring",
+    "format": "article",
+    "company": "Various",
+    "createdAt": "2026-12-17T15:32:20.056Z",
+    "access": "free"
+  },
+  {
+    "id": "cs-1797521540058-p5f7pig",
+    "slug": "weekly-dose-of-optimism-216",
+    "title": "Weekly Dose of Optimism #216",
+    "url": "https://www.notboring.co/p/weekly-dose-of-optimism-216",
+    "category": "platform-strategy",
+    "tags": [
+      "how .* built",
+      "inside .*'s",
+      "company",
+      "business"
+    ],
+    "description": "Cancer Drugs, The Nuclear Company, Warhound, Consciousness, Marathon Alchemy + Extra Doses",
+    "datePublished": "2026-10-23",
+    "source": "Not Boring",
+    "format": "article",
+    "company": "Various",
+    "createdAt": "2026-12-17T15:32:20.058Z",
+    "access": "free"
+  },
+  {
+    "id": "cs-1797521541226-wcxgi67",
+    "slug": "announcing-yc-top-companies-2026",
+    "title": "Announcing YC Top Companies 2026",
+    "url": "https://www.ycombinator.com/blog/introducing-the-2026-yc-top-100-companies/",
+    "category": "product-launch",
+    "tags": [
+      "breakdown of",
+      "\\$\\d+.*revenue",
+      "startup",
+      "founder"
+    ],
+    "description": "Today we're excited to share the 2026 YC Top Companies list. The list includes the 100 most valuable private YC companies as of November 1, 2026.",
+    "datePublished": "2026-12-16",
+    "source": "Y Combinator Blog",
+    "format": "article",
+    "company": "Various",
+    "createdAt": "2026-12-17T15:32:21.226Z",
+    "access": "free"
+  },
+  {
+    "id": "cs-1797521540067-6e6mex5",
+    "slug": "weekly-dose-of-optimism-213",
+    "title": "Weekly Dose of Optimism #213",
+    "url": "https://www.notboring.co/p/weekly-dose-of-optimism-213",
+    "category": "platform-strategy",
+    "tags": [
+      "how .* built",
+      "\\$\\d+.*revenue",
+      "company"
+    ],
+    "description": "Starship Orbital, America.gov, Matic Master Plan, Freckle, Heart Age + Extra Doses",
+    "datePublished": "2026-10-02",
+    "source": "Not Boring",
+    "format": "article",
+    "company": "Various",
+    "createdAt": "2026-12-17T15:32:20.067Z",
+    "access": "free"
+  },
+  {
+    "id": "cs-1797521540264-mthp4yv",
+    "slug": "future-50-is-back",
+    "title": "Future 50 is back",
+    "url": "https://www.generalist.com/p/future-50-2026",
+    "category": "platform-strategy",
+    "tags": [
+      "how .* built",
+      "\\$\\d+.*revenue",
+      "company"
+    ],
+    "description": "The fifty highest-potential startups in the world, nominated by leading investors, selected by The Generalist.",
+    "datePublished": "2026-11-19",
+    "source": "The Generalist",
+    "format": "article",
+    "company": "Various",
+    "createdAt": "2026-12-17T15:32:20.265Z",
+    "access": "free"
+  },
+  {
+    "id": "cs-1797521540072-8ibhol4",
+    "slug": "weekly-dose-of-optimism-211",
+    "title": "Weekly Dose of Optimism #211",
+    "url": "https://www.notboring.co/p/weekly-dose-of-optimism-211",
+    "category": "platform-strategy",
+    "tags": [
+      "how .* built",
+      "company",
+      "business"
+    ],
+    "description": "Tarlatamab, Fayuvi, NGI, Jev, Thatch $1B + Extra Doses",
+    "datePublished": "2026-09-18",
+    "source": "Not Boring",
+    "format": "article",
+    "company": "Various",
+    "createdAt": "2026-12-17T15:32:20.072Z",
+    "access": "free"
   }
 ]
