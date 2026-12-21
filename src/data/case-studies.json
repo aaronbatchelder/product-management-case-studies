@@ -4717,5 +4717,145 @@
     "company": "Various",
     "createdAt": "2026-02-06T09:19:49.075Z",
     "access": "free"
+  },
+  {
+    "id": "cs-1797877855891-u4mok7j",
+    "slug": "weekly-dose-of-optimism-222",
+    "title": "Weekly Dose of Optimism #222",
+    "url": "https://www.notboring.co/p/weekly-dose-of-optimism-222",
+    "category": "platform-strategy",
+    "tags": [
+      "case study",
+      "how .* built",
+      "inside .*'s",
+      "\\$\\d+.*revenue",
+      "strategy"
+    ],
+    "description": "CellGemma, BAJAA, Kyber Galaxy, Samsung River DC, Amazon Ergo, Euler + Strategy Case + Extra Doses",
+    "datePublished": "2026-12-04",
+    "source": "Not Boring",
+    "format": "article",
+    "company": "Various",
+    "createdAt": "2026-12-21T18:30:55.891Z",
+    "access": "free"
+  },
+  {
+    "id": "cs-1797877855895-akgliek",
+    "slug": "of-miracles-and-moats",
+    "title": "Of Miracles and Moats",
+    "url": "https://www.notboring.co/p/of-miracles-and-moats",
+    "category": "platform-strategy",
+    "tags": [
+      "how .* built",
+      "how .* grew",
+      "\\$\\d+.*revenue",
+      "from \\d+ to \\d+",
+      "company"
+    ],
+    "description": "Cycles, Bubbles, and the Golden Age of Consumer Surplus",
+    "datePublished": "2026-11-11",
+    "source": "Not Boring",
+    "format": "article",
+    "company": "Various",
+    "createdAt": "2026-12-21T18:30:55.895Z",
+    "access": "free"
+  },
+  {
+    "id": "cs-1797877855896-8ljdl3i",
+    "slug": "weekly-dose-of-optimism-216",
+    "title": "Weekly Dose of Optimism #216",
+    "url": "https://www.notboring.co/p/weekly-dose-of-optimism-216",
+    "category": "platform-strategy",
+    "tags": [
+      "how .* built",
+      "inside .*'s",
+      "company",
+      "business"
+    ],
+    "description": "Cancer Drugs, The Nuclear Company, Warhound, Consciousness, Marathon Alchemy + Extra Doses",
+    "datePublished": "2026-10-23",
+    "source": "Not Boring",
+    "format": "article",
+    "company": "Various",
+    "createdAt": "2026-12-21T18:30:55.896Z",
+    "access": "free"
+  },
+  {
+    "id": "cs-1797877857772-p54qoed",
+    "slug": "announcing-yc-top-companies-2026",
+    "title": "Announcing YC Top Companies 2026",
+    "url": "https://www.ycombinator.com/blog/introducing-the-2026-yc-top-100-companies/",
+    "category": "product-launch",
+    "tags": [
+      "breakdown of",
+      "\\$\\d+.*revenue",
+      "startup",
+      "founder"
+    ],
+    "description": "Today we're excited to share the 2026 YC Top Companies list. The list includes the 100 most valuable private YC companies as of November 1, 2026.",
+    "datePublished": "2026-12-16",
+    "source": "Y Combinator Blog",
+    "format": "article",
+    "company": "Various",
+    "createdAt": "2026-12-21T18:30:57.772Z",
+    "access": "free"
+  },
+  {
+    "id": "cs-1797877855886-h5x4gne",
+    "slug": "weekly-dose-of-optimism-224",
+    "title": "Weekly Dose of Optimism #224",
+    "url": "https://www.notboring.co/p/weekly-dose-of-optimism-224",
+    "category": "platform-strategy",
+    "tags": [
+      "how .* built",
+      "strategy",
+      "company",
+      "business"
+    ],
+    "description": "Skydive, Conjectures, Westmag, Neion, Ramp, and Antares Raise, Radiant Goes Critical, Base 1 GWh, &#960;&#8321;, Science Takes on Parkinsons, The Merge Part II, Receiver Theory of Genius + Extra Doses",
+    "datePublished": "2026-12-18",
+    "source": "Not Boring",
+    "format": "article",
+    "company": "Various",
+    "createdAt": "2026-12-21T18:30:55.887Z",
+    "access": "free"
+  },
+  {
+    "id": "cs-1797877855906-9y2dfle",
+    "slug": "weekly-dose-of-optimism-213",
+    "title": "Weekly Dose of Optimism #213",
+    "url": "https://www.notboring.co/p/weekly-dose-of-optimism-213",
+    "category": "platform-strategy",
+    "tags": [
+      "how .* built",
+      "\\$\\d+.*revenue",
+      "company"
+    ],
+    "description": "Starship Orbital, America.gov, Matic Master Plan, Freckle, Heart Age + Extra Doses",
+    "datePublished": "2026-10-02",
+    "source": "Not Boring",
+    "format": "article",
+    "company": "Various",
+    "createdAt": "2026-12-21T18:30:55.906Z",
+    "access": "free"
+  },
+  {
+    "id": "cs-1797877856109-xjjw8ap",
+    "slug": "future-50-is-back",
+    "title": "Future 50 is back",
+    "url": "https://www.generalist.com/p/future-50-2026",
+    "category": "platform-strategy",
+    "tags": [
+      "how .* built",
+      "\\$\\d+.*revenue",
+      "company"
+    ],
+    "description": "The fifty highest-potential startups in the world, nominated by leading investors, selected by The Generalist.",
+    "datePublished": "2026-11-19",
+    "source": "The Generalist",
+    "format": "article",
+    "company": "Various",
+    "createdAt": "2026-12-21T18:30:56.109Z",
+    "access": "free"
   }
 ]
