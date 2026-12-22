@@ -9,6 +9,7 @@ export interface RSSSource {
   category: string; // Default category for new items
   quality: "high" | "medium"; // Quality tier
   keywords: string[]; // Keywords that indicate case study content
+  caseStudiesOnly?: boolean; // Everything it publishes is a case study, so skip matching
 }
 
 export const RSS_SOURCES: RSSSource[] = [
@@ -23,23 +24,15 @@ export const RSS_SOURCES: RSSSource[] = [
   },
   {
     name: "First Round Review",
-    feedUrl: "https://review.firstround.com/feed.xml",
+    feedUrl: "https://review.firstround.com/articles/rss/",
     websiteUrl: "https://review.firstround.com",
     category: "product-launch",
     quality: "high",
     keywords: ["product-market fit", "founder", "startup", "growth", "strategy"],
   },
   {
-    name: "Reforge Blog",
-    feedUrl: "https://www.reforge.com/blog/rss.xml",
-    websiteUrl: "https://www.reforge.com/blog",
-    category: "growth-acquisition",
-    quality: "high",
-    keywords: ["growth", "retention", "monetization", "strategy"],
-  },
-  {
-    name: "a]16z",
-    feedUrl: "https://a16z.com/feed/",
+    name: "a16z",
+    feedUrl: "https://www.a16z.news/feed",
     websiteUrl: "https://a16z.com",
     category: "platform-strategy",
     quality: "high",
@@ -65,7 +58,7 @@ export const RSS_SOURCES: RSSSource[] = [
   },
   {
     name: "Brian Balfour",
-    feedUrl: "https://brianbalfour.com/feed",
+    feedUrl: "https://blog.brianbalfour.com/feed",
     websiteUrl: "https://brianbalfour.com",
     category: "growth-acquisition",
     quality: "high",
@@ -108,14 +101,6 @@ export const RSS_SOURCES: RSSSource[] = [
 
   // Tier 2: Good PM content
   {
-    name: "Mind the Product",
-    feedUrl: "https://www.mindtheproduct.com/feed/",
-    websiteUrl: "https://www.mindtheproduct.com",
-    category: "product-launch",
-    quality: "medium",
-    keywords: ["case study", "product", "PM", "strategy"],
-  },
-  {
     name: "Product Coalition",
     feedUrl: "https://productcoalition.com/feed",
     websiteUrl: "https://productcoalition.com",
@@ -125,7 +110,8 @@ export const RSS_SOURCES: RSSSource[] = [
   },
   {
     name: "Growth.Design",
-    feedUrl: "https://growth.design/feed.xml",
+    feedUrl: "https://growth.design/case-studies/rss",
+    caseStudiesOnly: true,
     websiteUrl: "https://growth.design",
     category: "retention-engagement",
     quality: "high",
@@ -133,7 +119,8 @@ export const RSS_SOURCES: RSSSource[] = [
   },
   {
     name: "Built for Mars",
-    feedUrl: "https://builtformars.com/feed",
+    feedUrl: "https://builtformars.com/case-studies/feed.xml",
+    caseStudiesOnly: true,
     websiteUrl: "https://builtformars.com",
     category: "user-research",
     quality: "high",

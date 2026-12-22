@@ -1,268 +1,175 @@
 /**
- * RSS Feed Monitoring Script for GitHub Actions
- *
- * Checks configured RSS feeds for new case study content and outputs
- * candidates to a JSON file for PR review.
+ * RSS monitor for GitHub Actions. Finds likely case studies and adds them to
+ * src/data/case-studies.json for review in a single rolling pull request.
  *
  * Run with: npx tsx scripts/check-rss-feeds-gh.ts
+ *
+ * Optional environment:
+ *   PENDING_DIR   folder holding case-studies.json and rss-seen.json from the open PR
+ *   PR_BODY_FILE  where to write the pull request description
  */
 
 import * as fs from "fs";
 import * as path from "path";
 
 import {
-  RSS_SOURCES,
-  CASE_STUDY_INDICATORS,
-  EXCLUSION_KEYWORDS,
-  type RSSSource,
-} from "../src/lib/rss-sources";
-import type { CaseStudy, Format } from "../src/lib/types";
+  isRecent,
+  matchCaseStudy,
+  mergeCandidates,
+  normalizeUrl,
+  parseFeed,
+  type FeedItem,
+} from "../src/lib/rss-filter";
+import { RSS_SOURCES, type RSSSource } from "../src/lib/rss-sources";
+import type { CaseStudy } from "../src/lib/types";
 
-interface FeedItem {
-  title: string;
-  link: string;
-  pubDate?: string;
-  description?: string;
-  content?: string;
+const DATA_DIR = path.join(process.cwd(), "src/data");
+const CASE_STUDIES_FILE = path.join(DATA_DIR, "case-studies.json");
+const SEEN_FILE = path.join(DATA_DIR, "rss-seen.json");
+const { PENDING_DIR, PR_BODY_FILE } = process.env;
+
+const readJson = <T>(file: string): T => JSON.parse(fs.readFileSync(file, "utf-8"));
+
+function readPending<T>(name: string): T[] {
+  const file = PENDING_DIR && path.join(PENDING_DIR, name);
+  return file && fs.existsSync(file) ? readJson<T[]>(file) : [];
 }
 
-interface CaseStudyCandidate extends CaseStudy {
-  matchScore: number;
-  matchedKeywords: string[];
-  sourceFeed: string;
+function warn(message: string) {
+  console.log(process.env.GITHUB_ACTIONS ? `::warning::${message}` : `  ⚠ ${message}`);
 }
 
-const CASE_STUDIES_FILE = path.join(
-  process.cwd(),
-  "src/data/case-studies.json"
-);
-const OUTPUT_FILE = path.join(process.cwd(), "new-case-studies.json");
-
-// Simple XML parser for RSS feeds
-function parseRSSXML(xml: string): FeedItem[] {
-  const items: FeedItem[] = [];
-
-  const itemRegex = /<item[^>]*>([\s\S]*?)<\/item>|<entry[^>]*>([\s\S]*?)<\/entry>/gi;
-  let match;
-
-  while ((match = itemRegex.exec(xml)) !== null) {
-    const content = match[1] || match[2];
-
-    const titleMatch = content.match(/<title[^>]*>(?:<!\[CDATA\[)?([\s\S]*?)(?:\]\]>)?<\/title>/i);
-    const linkMatch =
-      content.match(/<link[^>]*>(?:<!\[CDATA\[)?([\s\S]*?)(?:\]\]>)?<\/link>/i) ||
-      content.match(/<link[^>]*href=["']([^"']+)["'][^>]*\/?>/i);
-    const pubDateMatch =
-      content.match(/<pubDate[^>]*>([\s\S]*?)<\/pubDate>/i) ||
-      content.match(/<published[^>]*>([\s\S]*?)<\/published>/i) ||
-      content.match(/<updated[^>]*>([\s\S]*?)<\/updated>/i);
-    const descMatch =
-      content.match(/<description[^>]*>(?:<!\[CDATA\[)?([\s\S]*?)(?:\]\]>)?<\/description>/i) ||
-      content.match(/<summary[^>]*>(?:<!\[CDATA\[)?([\s\S]*?)(?:\]\]>)?<\/summary>/i);
-    const contentMatch = content.match(
-      /<content:encoded[^>]*>(?:<!\[CDATA\[)?([\s\S]*?)(?:\]\]>)?<\/content:encoded>/i
-    );
-
-    if (titleMatch && linkMatch) {
-      items.push({
-        title: decodeHTMLEntities(titleMatch[1].trim()),
-        link: linkMatch[1].trim(),
-        pubDate: pubDateMatch ? pubDateMatch[1].trim() : undefined,
-        description: descMatch ? decodeHTMLEntities(descMatch[1].trim()) : undefined,
-        content: contentMatch ? decodeHTMLEntities(contentMatch[1].trim()) : undefined,
-      });
-    }
-  }
-
-  return items;
-}
-
-function decodeHTMLEntities(text: string): string {
-  return text
-    .replace(/&amp;/g, "&")
-    .replace(/&lt;/g, "<")
-    .replace(/&gt;/g, ">")
-    .replace(/&quot;/g, '"')
-    .replace(/&#39;/g, "'")
-    .replace(/&nbsp;/g, " ")
-    .replace(/<[^>]+>/g, "")
-    .trim();
-}
-
-function scoreContent(
-  item: FeedItem,
-  source: RSSSource
-): { score: number; matchedKeywords: string[] } {
-  const textToSearch = `${item.title} ${item.description || ""} ${item.content || ""}`.toLowerCase();
-  const matchedKeywords: string[] = [];
-  let score = 0;
-
-  for (const pattern of CASE_STUDY_INDICATORS) {
-    const regex = new RegExp(pattern, "i");
-    if (regex.test(textToSearch)) {
-      score += 20;
-      matchedKeywords.push(pattern);
-    }
-  }
-
-  for (const keyword of source.keywords) {
-    if (textToSearch.includes(keyword.toLowerCase())) {
-      score += 10;
-      matchedKeywords.push(keyword);
-    }
-  }
-
-  for (const keyword of EXCLUSION_KEYWORDS) {
-    if (textToSearch.includes(keyword.toLowerCase())) {
-      score -= 50;
-    }
-  }
-
-  if (source.quality === "high") {
-    score += 5;
-  }
-
-  return { score, matchedKeywords };
-}
-
-async function fetchFeed(source: RSSSource): Promise<FeedItem[]> {
+async function fetchFeed(source: RSSSource): Promise<FeedItem[] | null> {
   try {
-    console.log(`  Fetching: ${source.name}...`);
     const response = await fetch(source.feedUrl, {
-      headers: {
-        "User-Agent": "ProductCaseStudies/1.0 (RSS Monitor)",
-      },
+      headers: { "User-Agent": "ProductCaseStudies/1.0 (RSS Monitor)" },
+      signal: AbortSignal.timeout(20_000),
     });
-
-    if (!response.ok) {
-      console.log(`    ⚠ HTTP ${response.status} for ${source.name}`);
-      return [];
-    }
-
-    const xml = await response.text();
-    const items = parseRSSXML(xml);
-    console.log(`    ✓ Found ${items.length} items`);
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const items = parseFeed(await response.text());
+    if (items.length === 0) throw new Error("no items in feed");
     return items;
   } catch (error) {
-    console.log(`    ✗ Error fetching ${source.name}: ${(error as Error).message}`);
-    return [];
+    warn(`${source.name}: ${(error as Error).message} (${source.feedUrl})`);
+    return null;
   }
 }
 
-function normalizeUrl(url: string): string {
-  try {
-    const parsed = new URL(url);
-    return `${parsed.hostname}${parsed.pathname.replace(/\/$/, "")}`.toLowerCase();
-  } catch {
-    return url.toLowerCase();
-  }
-}
-
-function generateSlug(title: string): string {
+function toSlug(title: string): string {
   return title
     .toLowerCase()
     .replace(/[^a-z0-9\s-]/g, "")
-    .replace(/\s+/g, "-")
-    .replace(/-+/g, "-")
-    .substring(0, 80);
+    .trim()
+    .replace(/[\s-]+/g, "-")
+    .substring(0, 80)
+    .replace(/^-|-$/g, "");
 }
 
-function generateId(): string {
-  return `cs-${Date.now()}-${Math.random().toString(36).substring(2, 9)}`;
+function toCaseStudy(item: FeedItem, source: RSSSource): CaseStudy {
+  const now = new Date();
+  const published = item.pubDate ? new Date(item.pubDate) : now;
+  return {
+    id: `cs-${now.getTime()}-${Math.random().toString(36).substring(2, 9)}`,
+    slug: toSlug(item.title),
+    title: item.title,
+    url: item.link,
+    category: source.category,
+    tags: [],
+    description: item.description?.substring(0, 300) ?? "",
+    datePublished: (Number.isNaN(published.getTime()) ? now : published)
+      .toISOString()
+      .split("T")[0],
+    source: source.name,
+    format: "article",
+    company: "Various",
+    createdAt: now.toISOString(),
+    access: "free",
+  };
 }
 
-function parseDate(dateStr?: string): string {
-  if (!dateStr) return new Date().toISOString().split("T")[0];
-  try {
-    const date = new Date(dateStr);
-    if (!isNaN(date.getTime())) {
-      return date.toISOString().split("T")[0];
-    }
-  } catch {
-    // ignore
-  }
-  return new Date().toISOString().split("T")[0];
+/** Feed text is untrusted: stop it breaking the table, adding links or pinging people. */
+const escapeCell = (text: string) =>
+  text.replace(/[\\`*_[\]<>|#]/g, "\\$&").replace(/@/g, "@\u200b");
+
+function prBody(entries: CaseStudy[]): string {
+  const rows = entries.map(
+    (s) =>
+      `| ${escapeCell(s.title)} | ${escapeCell(s.source)} | ${s.datePublished} | ${escapeCell(s.category)} | <${encodeURI(decodeURI(s.url)).replace(/[|<>]/g, "")}> |`
+  );
+  return [
+    `**${entries.length}** case study candidates to review. The bot updates this one PR rather than opening new ones.`,
+    "",
+    "| Title | Source | Published | Category | Link |",
+    "|---|---|---|---|---|",
+    ...rows,
+    "",
+    "**To review:** edit `src/data/case-studies.json` on this branch, then merge.",
+    "",
+    "- **Keep:** leave the entry in, and fix its category, company and tags.",
+    "- **Reject:** delete the entry. It stays in `src/data/rss-seen.json`, so it won't come back.",
+    "- **Reject all:** delete every entry and still merge. If you close the PR instead, they will be proposed again.",
+    "",
+    "Edits to those two files are kept when the bot updates this branch. Changes to other files are not.",
+    "",
+  ].join("\n");
 }
 
 async function main() {
-  console.log("🔍 Product Case Studies RSS Monitor (GitHub Actions)\n");
-  console.log(`Checking ${RSS_SOURCES.length} sources...\n`);
+  // Fail rather than carry on if this can't be read: we are about to overwrite it.
+  const published = readJson<CaseStudy[]>(CASE_STUDIES_FILE);
+  const seen = fs.existsSync(SEEN_FILE) ? readJson<string[]>(SEEN_FILE) : [];
 
-  // Load existing case studies to check for duplicates
-  let existingStudies: CaseStudy[] = [];
-  try {
-    const data = fs.readFileSync(CASE_STUDIES_FILE, "utf-8");
-    existingStudies = JSON.parse(data);
-  } catch {
-    console.log("Warning: Could not load existing case studies");
-  }
+  console.log(`Checking ${RSS_SOURCES.length} feeds...`);
+  const feeds = await Promise.all(RSS_SOURCES.map(fetchFeed));
+  if (feeds.every((items) => items === null)) throw new Error("Every feed failed");
 
-  const existingUrls = new Set(existingStudies.map((s) => normalizeUrl(s.url)));
-  const newCandidates: CaseStudyCandidate[] = [];
-  // Higher threshold = stricter filtering for actual case studies
-  const SCORE_THRESHOLD = 40;
-
-  for (const source of RSS_SOURCES) {
-    const items = await fetchFeed(source);
-
-    for (const item of items) {
-      const normalizedUrl = normalizeUrl(item.link);
-      if (existingUrls.has(normalizedUrl)) {
-        continue;
-      }
-
-      const { score, matchedKeywords } = scoreContent(item, source);
-
-      if (score >= SCORE_THRESHOLD) {
-        const candidate: CaseStudyCandidate = {
-          id: generateId(),
-          slug: generateSlug(item.title),
-          title: item.title,
-          url: item.link,
-          category: source.category,
-          tags: matchedKeywords.slice(0, 5),
-          description: item.description?.substring(0, 300) || "",
-          datePublished: parseDate(item.pubDate),
-          source: source.name,
-          format: "article" as Format,
-          company: "Various",
-          createdAt: new Date().toISOString(),
-          access: "free", // RSS sources are typically free
-          matchScore: score,
-          matchedKeywords,
-          sourceFeed: source.name,
-        };
-
-        newCandidates.push(candidate);
-        existingUrls.add(normalizedUrl);
-      }
+  const found: CaseStudy[] = [];
+  const reasons = new Map<string, string>();
+  feeds.forEach((items, i) => {
+    for (const item of items ?? []) {
+      const reason = isRecent(item.pubDate) && matchCaseStudy(item, RSS_SOURCES[i]);
+      if (!reason) continue;
+      found.push(toCaseStudy(item, RSS_SOURCES[i]));
+      reasons.set(normalizeUrl(item.link), reason);
     }
+  });
+
+  const result = mergeCandidates({
+    published,
+    seen,
+    pending: readPending<CaseStudy>("case-studies.json"),
+    pendingSeen: readPending<string>("rss-seen.json"),
+    found,
+  });
+
+  const slugs = new Set([...published, ...result.entries].map((s) => s.slug));
+  const used = new Set(published.map((s) => s.slug));
+  for (const entry of result.entries) {
+    const base = entry.slug || "case-study";
+    let slug = base;
+    for (let n = 2; used.has(slug) || (slug !== base && slugs.has(slug)); n++) slug = `${base}-${n}`;
+    entry.slug = slug;
+    used.add(slug);
   }
 
-  console.log("\n" + "=".repeat(50));
-  console.log(`✅ Found ${newCandidates.length} new case study candidates`);
-
-  if (newCandidates.length > 0) {
-    // Sort by score descending
-    newCandidates.sort((a, b) => b.matchScore - a.matchScore);
-
-    // Write candidates to file for PR review
-    fs.writeFileSync(OUTPUT_FILE, JSON.stringify(newCandidates, null, 2));
-    console.log(`\n📝 Wrote candidates to: ${OUTPUT_FILE}`);
-
-    // Also append to case-studies.json (reviewers can edit/remove before merging)
-    const updatedStudies = [...existingStudies, ...newCandidates.map(({ matchScore, matchedKeywords, sourceFeed, ...study }) => study)];
-    fs.writeFileSync(CASE_STUDIES_FILE, JSON.stringify(updatedStudies, null, 2));
-    console.log(`📚 Updated case-studies.json with ${newCandidates.length} new entries`);
-
-    console.log("\nTop candidates:");
-    for (const candidate of newCandidates.slice(0, 5)) {
-      console.log(`  • [${candidate.matchScore}] ${candidate.title.substring(0, 50)}...`);
-      console.log(`    Source: ${candidate.sourceFeed}`);
-    }
-  } else {
-    console.log("\nNo new candidates to add.");
+  console.log(`${result.added.length} new, ${result.entries.length} awaiting review`);
+  for (const s of result.added) {
+    console.log(`  • ${s.title} [${s.source}] (${reasons.get(normalizeUrl(s.url))})`);
   }
+
+  if (result.entries.length > 0) {
+    fs.writeFileSync(
+      CASE_STUDIES_FILE,
+      JSON.stringify([...published, ...result.entries], null, 2)
+    );
+  }
+  if (result.seen.length !== seen.length) {
+    fs.writeFileSync(SEEN_FILE, JSON.stringify(result.seen, null, 2) + "\n");
+  }
+  if (PR_BODY_FILE) fs.writeFileSync(PR_BODY_FILE, prBody(result.entries));
 }
 
-main().catch(console.error);
+main().catch((error) => {
+  console.error(error);
+  process.exitCode = 1;
+});
