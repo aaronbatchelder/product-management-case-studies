@@ -2983,9 +2983,6 @@
     "category": "platform-strategy",
     "tags": [
       "case study",
-      "how .* built",
-      "how .* grew",
-      "what .* learned",
       "the story of"
     ],
     "description": "Forrest Heath III&#8217;s Joyride to Rebuild the Internet (Then Everything Else)",
@@ -3005,9 +3002,6 @@
     "category": "platform-strategy",
     "tags": [
       "case study",
-      "how .* built",
-      "how .* grew",
-      "what .* learned",
       "deep dive"
     ],
     "description": "a16k word essay on a16z on the day of a15b fundraise",
@@ -3026,8 +3020,6 @@
     "url": "https://www.notboring.co/p/hardware-is-a-fruit",
     "category": "platform-strategy",
     "tags": [
-      "how .* built",
-      "what .* learned",
       "deep dive",
       "company",
       "business"
@@ -3049,7 +3041,6 @@
     "category": "growth-acquisition",
     "tags": [
       "lessons from",
-      "what .* learned",
       "deep dive",
       "growth",
       "viral"
@@ -3091,7 +3082,6 @@
     "url": "https://www.lennysnewsletter.com/p/chatgpt-apps-are-about-to-be-the",
     "category": "product-launch",
     "tags": [
-      "how .* built",
       "breakdown",
       "how",
       "growth",
@@ -3113,8 +3103,6 @@
     "url": "https://www.notboring.co/p/16-lessons-on-selling-and-life-from",
     "category": "platform-strategy",
     "tags": [
-      "how .* built",
-      "what .* learned",
       "strategy",
       "company",
       "business"
@@ -3135,9 +3123,7 @@
     "url": "https://www.generalist.com/p/steve-case",
     "category": "platform-strategy",
     "tags": [
-      "how .* grew",
       "lessons from",
-      "what .* learned",
       "company"
     ],
     "description": "Steve Case&#8217;s lessons for founders building in the AI gold rush.",
@@ -3177,8 +3163,6 @@
     "url": "https://www.ycombinator.com/blog/congratulations-to-equipmentshare/",
     "category": "product-launch",
     "tags": [
-      "how .* built",
-      "how .* grew",
       "startup",
       "founder"
     ],
@@ -3198,7 +3182,6 @@
     "url": "https://andrewchen.com/how-to-break-into-silicon-valley/",
     "category": "growth-acquisition",
     "tags": [
-      "what .* learned",
       "growth",
       "network effects",
       "viral"
@@ -3240,7 +3223,6 @@
     "url": "https://www.ycombinator.com/blog/meesho-goes-public/",
     "category": "product-launch",
     "tags": [
-      "what .* learned",
       "startup",
       "founder",
       "growth"
@@ -3261,8 +3243,6 @@
     "url": "https://www.ycombinator.com/blog/groww/",
     "category": "product-launch",
     "tags": [
-      "how .* grew",
-      "what .* learned",
       "founder"
     ],
     "description": "Today, Groww, India's leading digital investing platform, goes public. Tens of millions use Groww to invest simply and confidently in stocks, mutual funds, and ETFs. As YC's first company to list in India, we couldn't be more proud.",
@@ -3281,7 +3261,6 @@
     "url": "https://www.ycombinator.com/blog/michael-seibel-partner-emeritus/",
     "category": "product-launch",
     "tags": [
-      "what .* learned",
       "startup",
       "founder",
       "growth"
@@ -3322,7 +3301,6 @@
     "url": "https://andrewchen.com/ai-blogging/",
     "category": "growth-acquisition",
     "tags": [
-      "what .* learned",
       "marketplace",
       "network effects"
     ],
@@ -3342,7 +3320,6 @@
     "url": "https://www.caseyaccidental.com/p/when-growth-plateaus-how-and-when",
     "category": "growth-acquisition",
     "tags": [
-      "how .* built",
       "growth",
       "loops"
     ],
@@ -3362,7 +3339,6 @@
     "url": "https://www.caseyaccidental.com/p/marketplaces-are-getting-harder-adapt",
     "category": "growth-acquisition",
     "tags": [
-      "how .* built",
       "growth",
       "marketplace"
     ],
@@ -3382,7 +3358,6 @@
     "url": "https://stratechery.com/2026/tsmc-risk/",
     "category": "platform-strategy",
     "tags": [
-      "how .* built",
       "strategy",
       "business model"
     ],
@@ -3402,7 +3377,6 @@
     "url": "https://www.notboring.co/p/weekly-dose-of-optimism-169",
     "category": "platform-strategy",
     "tags": [
-      "what .* learned",
       "deep dive",
       "breakdown",
       "strategy",
@@ -3423,7 +3397,6 @@
     "url": "https://www.generalist.com/p/lessons-of-a-first-time-fund-manager",
     "category": "platform-strategy",
     "tags": [
-      "how .* built",
       "company",
       "strategy"
     ],
@@ -3443,7 +3416,6 @@
     "url": "https://www.generalist.com/p/mike-maples-2",
     "category": "platform-strategy",
     "tags": [
-      "what .* learned",
       "company",
       "strategy"
     ],
@@ -3501,7 +3473,6 @@
     "url": "https://www.caseyaccidental.com/p/superme-10-is-live-introducing-perspective",
     "category": "growth-acquisition",
     "tags": [
-      "how .* built",
       "growth"
     ],
     "description": "I&#8217;d like to thank many of you for testing SuperMe over the last few months.",
@@ -3520,8 +3491,6 @@
     "url": "https://www.notboring.co/p/weekly-dose-of-optimism-175",
     "category": "platform-strategy",
     "tags": [
-      "how .* built",
-      "what .* learned",
       "deep dive",
       "company",
       "business"
@@ -3542,9 +3511,7 @@
     "url": "https://www.generalist.com/p/why-being-a-generalist-vc-is-a-competitive-advantage",
     "category": "platform-strategy",
     "tags": [
-      "how .* built",
       "lessons from",
-      "what .* learned",
       "company",
       "strategy"
     ],
@@ -3564,7 +3531,6 @@
     "url": "https://www.productcoalition.com/p/designing-for-ai-disruption-how-to",
     "category": "product-launch",
     "tags": [
-      "how .* built",
       "product"
     ],
     "description": "Summary",
@@ -3695,7 +3661,6 @@
     "url": "https://www.lennysnewsletter.com/p/why-your-product-stopped-growing",
     "category": "product-launch",
     "tags": [
-      "how .* built",
       "lessons from",
       "how",
       "growth",
@@ -3717,8 +3682,6 @@
     "url": "https://www.lennysnewsletter.com/p/this-week-on-how-i-ai-claude-code",
     "category": "product-launch",
     "tags": [
-      "how .* built",
-      "what .* learned",
       "how",
       "growth",
       "strategy"
@@ -3870,9 +3833,7 @@
     "title": "Marketing Attribution for Scaling Startups",
     "url": "https://www.caseyaccidental.com/p/marketing-attribution-for-scaling",
     "category": "growth-acquisition",
-    "tags": [
-      "inside .*'s"
-    ],
+    "tags": [],
     "description": "I want to discuss a topic that every marketer and data analyst loves: attribution.",
     "datePublished": "2024-10-23",
     "source": "Casey Winters",
@@ -3888,9 +3849,7 @@
     "title": "I Want My Corners",
     "url": "https://www.caseyaccidental.com/p/i-want-my-corners",
     "category": "growth-acquisition",
-    "tags": [
-      "what .* learned"
-    ],
+    "tags": [],
     "description": "I work with a lot of product leaders and product managers that have direct access to CEOs, founders, or other leaders that are much more senior than them.",
     "datePublished": "2024-09-16",
     "source": "Casey Winters",
@@ -3999,8 +3958,6 @@
     "url": "https://www.notboring.co/p/robot-steps",
     "category": "platform-strategy",
     "tags": [
-      "how .* built",
-      "what .* learned",
       "strategy",
       "company",
       "business"
@@ -4042,8 +3999,6 @@
     "url": "https://www.notboring.co/p/the-company-as-a-machine-for-doing",
     "category": "platform-strategy",
     "tags": [
-      "how .* built",
-      "what .* learned",
       "deep dive",
       "company"
     ],
