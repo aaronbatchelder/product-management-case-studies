@@ -759,7 +759,7 @@
     "id": "42",
     "slug": "s-curves-and-product-sequencing",
     "title": "S-Curves and Product Sequencing",
-    "url": "https://caseyaccidental.com/s-curves-and-product-sequencing/",
+    "url": "https://www.caseyaccidental.com/p/finding-the-next-wave-of-growth-s",
     "category": "product-launch",
     "tags": [
       "S-curves",
@@ -796,7 +796,7 @@
     "id": "44",
     "slug": "supply-driving-demand-goldilocks-zone",
     "title": "Supply Driving Demand: Goldilocks Zone",
-    "url": "https://caseyaccidental.com/tag/marketplaces/",
+    "url": "https://www.caseyaccidental.com/p/the-best-way-to-drive-demand-in-marketplaces",
     "category": "marketplace-dynamics",
     "tags": [
       "Marketplace growth"
@@ -1323,7 +1323,7 @@
     "id": "73",
     "slug": "post-pmf-people-customers-sales",
     "title": "Post-PMF: People, Customers, Sales",
-    "url": "https://www.ycombinator.com/library/7q-post-product-market-fit-people-customers-sales",
+    "url": "https://www.ycombinator.com/blog/after-pmf-people-customers-sales-by-mathilde-collin",
     "category": "b2b-product",
     "tags": [
       "Post-PMF",
@@ -1847,24 +1847,6 @@
     "access": "free"
   },
   {
-    "id": "102",
-    "slug": "ux-of-banking-12-banks-compared",
-    "title": "UX of Banking: 12 Banks Compared",
-    "url": "https://builtformars.com/case-studies/ux-of-banking",
-    "category": "user-research",
-    "tags": [
-      "Banking",
-      "Benchmarking"
-    ],
-    "description": "Comprehensive UK bank UX comparison",
-    "datePublished": "2023-01-01",
-    "source": "Peter Ramsey",
-    "format": "article",
-    "company": "Monzo, Revolut, Barclays",
-    "createdAt": "2026-02-05",
-    "access": "free"
-  },
-  {
     "id": "103",
     "slug": "robinhood-ux-during-a-crisis",
     "title": "Robinhood: UX During a Crisis",
@@ -1897,24 +1879,6 @@
     "source": "Peter Ramsey",
     "format": "slides",
     "company": "YouTube, TikTok",
-    "createdAt": "2026-02-05",
-    "access": "free"
-  },
-  {
-    "id": "105",
-    "slug": "fintech-collection-23-studies",
-    "title": "FinTech Collection (23 Studies)",
-    "url": "https://builtformars.com/collections/fintech",
-    "category": "platform-strategy",
-    "tags": [
-      "Fintech",
-      "Payments"
-    ],
-    "description": "23 fintech UX case studies",
-    "datePublished": "2023-01-01",
-    "source": "Peter Ramsey",
-    "format": "article",
-    "company": "Wise, Credit Karma",
     "createdAt": "2026-02-05",
     "access": "free"
   },
@@ -2297,7 +2261,7 @@
     "id": "126",
     "slug": "soulcycle-crisis-management",
     "title": "SoulCycle Crisis Management",
-    "url": "https://productschool.substack.com/p/the-best-moments-from-productcon-2",
+    "url": "https://productschool.substack.com/p/the-best-moments-from-productcon",
     "category": "pivots",
     "tags": [
       "Crisis",
@@ -2333,7 +2297,7 @@
     "id": "128",
     "slug": "tier-dott-merger-integration",
     "title": "TIER Dott Merger Integration",
-    "url": "https://productschool.substack.com/p/highlights-from-productcon-london-2",
+    "url": "https://productschool.substack.com/p/highlights-from-productcon-london",
     "category": "platform-strategy",
     "tags": [
       "M&A",
@@ -2904,24 +2868,6 @@
     "access": "free"
   },
   {
-    "id": "159",
-    "slug": "bounce-rate-61-to-22",
-    "title": "Bounce Rate: 61% to 22%",
-    "url": "https://productcoalition.com/how-we-managed-to-bring-down-the-bounce-rate-of-mobile-traffic-from-61-to-22-f88b8a13c51e",
-    "category": "retention-engagement",
-    "tags": [
-      "Mobile",
-      "PWA"
-    ],
-    "description": "PWA implementation for luxury fashion",
-    "datePublished": "2023-01-01",
-    "source": "Product Coalition",
-    "format": "article",
-    "company": "Luxury Fashion",
-    "createdAt": "2026-02-05",
-    "access": "free"
-  },
-  {
     "id": "160",
     "slug": "shape-up-from-pm-perspective",
     "title": "Shape Up from PM Perspective",
@@ -3034,53 +2980,11 @@
     "summary": "This case study explores how hardware can serve as a strategic platform to support \"good for you\" software that faces competitive disadvantages in pure software markets. The core challenge is that software designed with positive externalities (like privacy, focus, wellbeing) typically loses to more addictive or friction-free alternatives because the people making adoption decisions aren't the same ones who benefit long-term.\n\nDaylight Computer's approach treats hardware as a \"fruit\" that wraps valuable software \"seeds\" in an immediately appealing package. Users are drawn to purchase the hardware for tangible benefits (like blue light-free screens and high refresh rates), but stay for the software ecosystem built around focus and wellbeing. This strategy solves three critical problems: it provides immediate user value, generates developer revenue through hardware margins, and creates survival runway during the 3-7 years needed for network effects to mature. The hardware generates substantial cash flow (reMarkable, a predecessor, achieves $400M+ revenue at ~50% margins) that can subsidize development of pro-social software features.\n\nFor product managers, this demonstrates how hardware platforms can overcome the \"multipolar trap\" where good intentions lose to competitive pressure. When building products with positive externalities, consider whether hardware bundling could provide the activation energy needed for adoption, generate cash flow to sustain development, and create a controlled environment where better defaults can flourish without immediate competitive disadvantage."
   },
   {
-    "id": "cs-1770369587236-kf0q8ps",
-    "slug": "heading-into-2024-8211-life-update-books-links-and-more",
-    "title": "Heading into 2024 &#8211; Life update, books, links, and more",
-    "url": "https://andrewchen.com/heading-into-2024/",
-    "category": "growth-acquisition",
-    "tags": [
-      "lessons from",
-      "deep dive",
-      "growth",
-      "viral"
-    ],
-    "description": "Hi readers, Doing a short round up on various links, books, a quick life update, and other stuff going on. First, I did not write much in 2023 (I was busy!!) but am proud of what I published&#8230; Blog posts from 2023 How to design a referral program. I headed up Uber&#8217;s driver and rider [&#82",
-    "datePublished": "2024-01-03",
-    "source": "Andrew Chen",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:47.236Z",
-    "access": "free"
-  },
-  {
-    "id": "cs-1770369588903-le0hel3",
-    "slug": "my-5-favorite-not-boring-essays-of-2025",
-    "title": "My 5 Favorite Not Boring Essays of 2025",
-    "url": "https://www.notboring.co/p/my-5-favorite-not-boring-essays-of",
-    "category": "platform-strategy",
-    "tags": [
-      "case study",
-      "the story of",
-      "deep dive",
-      "strategy",
-      "company"
-    ],
-    "description": "Electric Slide, Means & Meaning, Cable Caballero, Most Human Wins, Great Differentiation",
-    "datePublished": "2025-12-23",
-    "source": "Not Boring",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:48.903Z",
-    "access": "free",
-    "summary": "This retrospective from newsletter writer Packy McCormick reveals strategic insights about content differentiation and audience building in an increasingly commoditized digital landscape. The key challenge addressed is how to maintain quality and uniqueness when AI and automation make it easier than ever to produce generic, undifferentiated content (\"slop\").\n\nMcCormick's approach involved a significant strategic pivot: shifting from high-frequency publishing to fewer, deeper essays that required extensive research and developed a distinctive worldview. He focused on \"means and meaning\" - the idea that while technology provides capabilities, humans must create purpose and differentiation. His content strategy emphasized going \"unbelievably deep\" on research, building intuition from first principles, and weaving together technology insights with philosophical frameworks.\n\nThe results were counterintuitive success - his longest, most research-intensive piece became the year's most popular, suggesting audiences reward depth over convenience. McCormick's portfolio companies are projected to potentially reach a quarter-trillion dollar combined market cap, indicating his deep-dive approach effectively identified high-potential opportunities.\n\nThe key takeaway for product managers is the \"Great Differentiation\" principle: as automation commoditizes basic offerings, the value premium shifts dramatically toward differentiated, high-craft products. Rather than competing on efficiency against machines, the winning strategy involves becoming uniquely human - developing novel approaches, deeper relationships, and distinctive positioning that can't be easily replicated by competitors or AI tools."
-  },
-  {
     "id": "cs-1770369586136-o96lfx5",
     "slug": "chatgpt-apps-are-about-to-be-the-next-big-distribution-channel-heres-how-to-buil",
     "title": "ChatGPT apps are about to be the next big distribution channel: Here’s how to build one",
     "url": "https://www.lennysnewsletter.com/p/chatgpt-apps-are-about-to-be-the",
-    "category": "product-launch",
+    "category": "ai-ml-product",
     "tags": [
       "breakdown",
       "how",
@@ -3091,201 +2995,42 @@
     "datePublished": "2026-01-20",
     "source": "Lenny's Newsletter",
     "format": "article",
-    "company": "Various",
+    "company": "OpenAI",
     "createdAt": "2026-02-06T09:19:46.136Z",
     "access": "free",
     "summary": "This case study explores how ChatGPT apps represent a significant new distribution channel opportunity for product managers, comparable to the App Store launch in 2008 or early SEO adoption. The key challenge addressed is that traditional app discovery requires users to find, install, and then use applications, creating friction in the user journey. ChatGPT apps solve this by enabling contextual surfacing - automatically suggesting relevant apps based on conversation context without requiring explicit search or installation.\n\nThe strategic approach involves building interactive widgets that appear directly within ChatGPT conversations using the Model Context Protocol (MCP). Unlike traditional apps, these widgets allow users to complete transactions and workflows without leaving the chat interface. The system works through three components: the ChatGPT conversation interface, backend APIs that define available \"tools\" or functions, and user-facing widgets built with web technologies. Major companies including Adobe, DoorDash, Canva, Figma, and Expedia have already partnered with OpenAI, demonstrating enterprise-level validation of this distribution channel.\n\nKey takeaways for product managers include recognizing this as a rare distribution opportunity with low barriers to entry but enormous reach potential. The contextual discovery model represents a fundamental shift from traditional app store mechanics, requiring PMs to think about tool descriptions as a new form of SEO. Early movers have the advantage of capturing user habits before the channel becomes saturated, making this particularly valuable for both enterprises seeking additional distribution and startups needing cost-effective user acquisition."
-  },
-  {
-    "id": "cs-1770369588896-asuabji",
-    "slug": "16-lessons-on-selling-and-life-from-my-5-year-old",
-    "title": "16 Lessons on Selling (and Life) from My 5-Year-Old",
-    "url": "https://www.notboring.co/p/16-lessons-on-selling-and-life-from",
-    "category": "platform-strategy",
-    "tags": [
-      "strategy",
-      "company",
-      "business"
-    ],
-    "description": "a little Sunday treat to celebrate Dev's first Donut Hat sale",
-    "datePublished": "2026-01-18",
-    "source": "Not Boring",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:48.896Z",
-    "access": "free",
-    "summary": "This case study follows a 5-year-old entrepreneur named Dev who started \"Donut Hats\" - a business selling Play-Doh ring hats wrapped in colorful tape - to fund his ambitious goal of building actual planets. The challenge was learning fundamental sales and business principles through real-world customer interactions, including handling rejection, gathering feedback, and understanding market dynamics.\n\nDev's approach combined basic business planning (pricing at $10 for family, targeting kids via parents who control purchasing power) with direct sales at playgrounds. Key strategies included persistence after initial rejections, real-time customer feedback collection, and adapting to situational opportunities (like helping retrieve a soccer ball to create rapport). The family systematically documented feedback in Apple Notes, treating each \"no\" as valuable market research rather than failure.\n\nThe venture achieved early traction with Dev making his first $2 sale, but more importantly generated crucial product insights. Customer feedback revealed fundamental design flaws (hats falling off heads) and market segmentation realities (not everyone is \"a hat guy\"). The experience demonstrated core sales principles: understanding your target market, the importance of persistence, treating rejection as data rather than defeat, and the value of situational awareness in sales timing.\n\nKey takeaways for product managers include the critical importance of direct customer interaction for product validation, systematic feedback collection even in early stages, and understanding that the decision-maker (parents) may differ from the end user (children) - a common B2B dynamic that applies across industries."
   },
   {
     "id": "cs-1770369589073-xzbmk6c",
     "slug": "bubble-memory-a-ceos-reflections-on-the-dotcom-boom-and-bust",
     "title": "Bubble Memory: A CEO’s Reflections on the Dotcom Boom and Bust",
     "url": "https://www.generalist.com/p/steve-case",
-    "category": "platform-strategy",
+    "category": "pivots",
     "tags": [
       "lessons from",
       "company"
     ],
-    "description": "Steve Case&#8217;s lessons for founders building in the AI gold rush.",
+    "description": "Steve Case’s lessons for founders building in the AI gold rush.",
     "datePublished": "2025-12-11",
     "source": "The Generalist",
     "format": "article",
-    "company": "Various",
+    "company": "AOL",
     "createdAt": "2026-02-06T09:19:49.073Z",
     "access": "free",
     "summary": "This case study examines Steve Case's experience building AOL during the dotcom boom and the lessons applicable to today's AI-driven startup environment. The key challenge addressed is how founders can build sustainable businesses during bubble periods when rapid growth, abundant capital, and market euphoria create both unprecedented opportunities and dangerous pitfalls.\n\nCase's approach centered on being a \"shock absorber\" for his organization - maintaining balance by \"delegating paranoia\" during highs and reinforcing optimism during lows. AOL's decade-long journey to success provided valuable perspective on sustainable growth versus hype-driven expansion. The company pioneered user experiences like screen names and instant messaging while growing from a small software company to a $222 billion giant that ultimately merged with Time Warner in a $350 billion deal. However, the merger ultimately failed, and AOL's valuation collapsed during the dotcom crash.\n\nKey takeaways for product managers include: maintaining long-term vision despite short-term market volatility, focusing on genuine user value creation rather than just riding technology waves, and understanding that transformative technologies like AI (similar to the internet) require proper policy frameworks and open access to prevent monopolization. Case emphasizes that while each bubble feels different, fundamental challenges around team building, culture scaling, and strategic partnerships remain consistent across technology cycles. The most critical insight is balancing innovation speed with sustainable business fundamentals."
-  },
-  {
-    "id": "cs-1770369588895-3mrxpc1",
-    "slug": "weekly-dose-of-optimism-177",
-    "title": "Weekly Dose of Optimism #177",
-    "url": "https://www.notboring.co/p/weekly-dose-of-optimism-6ba",
-    "category": "platform-strategy",
-    "tags": [
-      "the story of",
-      "deep dive",
-      "strategy",
-      "business"
-    ],
-    "description": "Founder Mode on Cancer, Cancer Vaccine, Zipline, Ocean Cleanup, TeraWave + Brex/Ramp, Levin/Ferriss, and Stewart Brand/Stripe Press",
-    "datePublished": "2026-01-23",
-    "source": "Not Boring",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:48.895Z",
-    "access": "free",
-    "summary": "This case study showcases multiple examples of \"founder mode\" approaches to tackling massive, complex challenges through personalized, data-driven strategies and innovative business models.\n\n**Key Problems Addressed:** The examples tackle fundamental global challenges including cancer treatment limitations, environmental plastic pollution, healthcare delivery to remote areas, and enterprise connectivity infrastructure gaps. Each represents a market where traditional solutions have fallen short or been inaccessible.\n\n**Strategic Approaches:** GitLab's Sid Sijbrandij exemplified extreme personalization by creating a 1,000+ page health documentation system, assembling specialized teams, and leveraging cutting-edge diagnostics when standard cancer treatments failed. The Ocean Cleanup scaled from a high school project to intercepting 2-5% of global plastic pollution through systematic engineering iteration. Zipline built autonomous delivery capabilities in challenging African markets before expanding to developed markets, while Blue Origin's TeraWave targets enterprise infrastructure gaps with a dual-layer satellite architecture.\n\n**Key PM Takeaways:** Product managers can learn the power of starting with extreme use cases or underserved markets to prove concepts before mainstream adoption. The \"founder mode\" approach of obsessive documentation, rapid iteration, and willingness to solve problems others won't address can create breakthrough solutions. These examples demonstrate how combining emerging technologies (AI, drones, satellites) with systematic approaches to previously intractable problems can create massive market opportunities while generating positive societal impact."
-  },
-  {
-    "id": "cs-1770369591831-6e4c9q6",
-    "slug": "congratulations-to-equipmentshare-on-going-public",
-    "title": "Congratulations to EquipmentShare on Going Public",
-    "url": "https://www.ycombinator.com/blog/congratulations-to-equipmentshare/",
-    "category": "product-launch",
-    "tags": [
-      "startup",
-      "founder"
-    ],
-    "description": "Today, EquipmentShare (YC W15) goes public. From Missouri to 373 locations nationwide, they've built the operating system construction has been missing—built by contractors, for contractors. Congrats to Jabbok, Willy, and the EquipmentShare team on a huge milestone.",
-    "datePublished": "2026-01-23",
-    "source": "Y Combinator Blog",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:51.831Z",
-    "access": "free",
-    "summary": "**EquipmentShare IPO: Building from Deep Domain Knowledge**\n\nEquipmentShare addressed the fundamental inefficiencies in construction equipment access and management. Contractors struggled with limited access to the right equipment, poor visibility into fleet operations, and fragmented systems that made running construction operations unnecessarily complex. The founders, coming from rural Missouri with hands-on construction experience, understood these pain points intimately rather than observing them from the outside.\n\nThe company's approach centered on solving their own problems first, embodying Y Combinator's principle of \"make something people want.\" They started with a straightforward equipment marketplace to democratize access to construction machinery, but evolved their strategy based on customer feedback. Rather than stopping at the initial solution, they expanded into a comprehensive operating system for jobsites, developing the T3 telematics and software platform that provided contractors with fleet management, machine tracking, and operational control capabilities.\n\nThe strategy proved successful, with EquipmentShare growing from a scrappy startup to a vertically integrated national platform that ultimately went public. Their evolution from equipment sharing to a full jobsite operating system demonstrates the power of continuous customer listening and iterative expansion.\n\n**Key PM Takeaway:** Deep domain expertise combined with a \"build-first, optimize-later\" mentality can create sustainable competitive advantages. Product managers should prioritize solving real problems they understand deeply, then systematically expand their solution based on customer needs rather than trying to \"disrupt\" entire industries from day one."
-  },
-  {
-    "id": "cs-1770369587233-us9029g",
-    "slug": "how-to-break-into-silicon-valley",
-    "title": "How to break into Silicon Valley",
-    "url": "https://andrewchen.com/how-to-break-into-silicon-valley/",
-    "category": "growth-acquisition",
-    "tags": [
-      "growth",
-      "network effects",
-      "viral"
-    ],
-    "description": "(Above: No, it doesn&#8217;t really look like this &#8212; and yes it&#8217;s mostly office parks and tech billboards. But I like to pretend) You&#8217;ll never regret spending time in SF If you work in tech, you&#8217;ll never regret spending 3-5 years in the Bay Area. This is advice I&#8217;ve bee",
-    "datePublished": "2024-02-26",
-    "source": "Andrew Chen",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:47.233Z",
-    "access": "free",
-    "summary": "This case study addresses the challenge of building a professional network and breaking into Silicon Valley's tech ecosystem as an outsider with limited connections. Andrew Chen shares his experience moving to the Bay Area in 2007 with only two contacts and systematically building relationships that transformed his career.\n\nChen's approach centered on creating a \"personal viral loop\" by methodically asking each person he met for introductions to 2-3 additional people, resulting in 3-5 new meetings daily for six months. He focused on asking for advice rather than trying to sell himself, leveraging people's passion for discussing their work. Key strategies included having \"a thing\" - a specific project or expertise area that made conversations more valuable for both parties. In Chen's case, this was growth metrics and user acquisition knowledge from his adtech background. He also emphasized finding and joining relevant \"cults\" or communities within the ecosystem.\n\nA critical component was documenting learnings through blogging, which created a \"network while you sleep\" effect. By writing about consensus ideas and concepts he learned from multiple conversations, Chen attracted inbound interest and expanded his reach beyond one-on-one meetings.\n\nFor product managers, key takeaways include: be systematic about networking rather than hoping for organic connections, always bring specific expertise or projects to discussions, focus on learning and advice-seeking rather than pitching, and create content that scales your networking efforts through documentation and sharing of insights."
-  },
-  {
-    "id": "cs-1770369587235-6jf4ob2",
-    "slug": "how-to-write-a-business-book-8212-behind-the-scenes-from-the-cold-start-problem",
-    "title": "How to write a business book &#8212; behind the scenes from THE COLD START PROBLEM",
-    "url": "https://andrewchen.com/how-to-write-a-business-book/",
-    "category": "growth-acquisition",
-    "tags": [
-      "the story of",
-      "growth",
-      "network effects",
-      "viral"
-    ],
-    "description": "(above: Me in Sep 2023, a happy author, finding the Japanese translated version of my book at the wonderful Daikanyama Tsutaya Books in Tokyo) &#160; Dear readers, As many of you know, 2 years ago I published my first book THE COLD START PROBLEM. It aims to tell the story of why some products &#8212",
-    "datePublished": "2024-01-15",
-    "source": "Andrew Chen",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:47.235Z",
-    "access": "free",
-    "summary": "This case study details Andrew Chen's 3-year journey writing \"The Cold Start Problem,\" a business book about network effects and why some products achieve massive user adoption while others fail. The key challenge was transforming years of fragmented industry knowledge and experience into a coherent, actionable framework that could help founders and product managers understand network effects beyond superficial industry jargon.\n\nChen's systematic approach involved several phases: First, he identified network effects as an important but poorly understood concept in the tech industry. He then conducted over 200 interviews with industry leaders, including founders and CEOs of major platforms like Slack, YouTube, Twitch, and Dropbox, collecting opinionated insights and real-world stories. To organize this massive amount of research, he studied successful business books to identify common structural formulas, then created detailed outlines that evolved from 3 pages to 30 pages before expanding to the final 300-page book.\n\nThe book became a commercial success, published in a dozen markets and translated into multiple languages including Japanese, Chinese, and Spanish. Chen received a \"high mid six-figures\" advance, considered very strong for a first-time author. For product managers, the key takeaways include the value of conducting extensive primary research through stakeholder interviews, the importance of collecting sharp, opinionated insights that can become memorable frameworks, and the need for systematic organization when synthesizing complex industry knowledge into actionable guidance."
-  },
-  {
-    "id": "cs-1770369591831-5xghdz1",
-    "slug": "meesho-goes-public",
-    "title": "Meesho Goes Public",
-    "url": "https://www.ycombinator.com/blog/meesho-goes-public/",
-    "category": "product-launch",
-    "tags": [
-      "startup",
-      "founder",
-      "growth"
-    ],
-    "description": "Meesho goes public today. From S16 to IPO, they’ve built one of India’s largest e-commerce platforms—empowering millions of small merchants to grow their businesses.\n\nCongrats to Vidit and Sanjeev on a decade of relentless building and listening to users!",
-    "datePublished": "2025-12-10",
-    "source": "Y Combinator Blog",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:51.831Z",
-    "access": "free",
-    "summary": "Meesho, a Y Combinator Summer 2016 company, identified a significant underserved market in India's retail ecosystem. The founders recognized that very small merchants - including homemakers selling products like sarees to friends and neighbors primarily through WhatsApp and Facebook - represented a large percentage of India's online retail market but lacked appropriate tools. Existing solutions like Shopify and BigCommerce were too expensive and complex for their needs. The key insight was that 3 million Indians were selling on Facebook, with less than 5% having websites, representing a massive opportunity in a market that appeared crowded but was actually underserved.\n\nMeesho's approach exemplified customer-driven product development over a decade-long journey. They started by building e-commerce tools integrated with Facebook's Graph API for order management and tracking. Through continuous customer feedback, they discovered supply chain and logistics were major pain points, leading them to tackle these complex problems rather than avoid them. They then built tools for content creators and influencers to help merchants drive traffic. Finally, in 2021, they launched a consumer-facing app competing directly with Flipkart and Amazon India.\n\nThe key takeaway for product managers is the power of relentless customer listening and following problems wherever they lead, even into difficult areas like supply chains. Meesho's success demonstrates that perceived market saturation often masks underserved segments, and that building solutions for hard problems creates defensible competitive advantages."
-  },
-  {
-    "id": "cs-1770369591831-qrrat6d",
-    "slug": "congratulations-to-groww",
-    "title": "Congratulations to Groww",
-    "url": "https://www.ycombinator.com/blog/groww/",
-    "category": "product-launch",
-    "tags": [
-      "founder"
-    ],
-    "description": "Today, Groww, India's leading digital investing platform, goes public. Tens of millions use Groww to invest simply and confidently in stocks, mutual funds, and ETFs. As YC's first company to list in India, we couldn't be more proud.",
-    "datePublished": "2025-11-12",
-    "source": "Y Combinator Blog",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:51.831Z",
-    "access": "free",
-    "summary": "This case study celebrates Groww's IPO, marking Y Combinator's first portfolio company to go public in India. Groww addressed the challenge of making investing accessible to millions of Indians through a digital platform that simplifies stock, mutual fund, and ETF investments. The company tackled a market where traditional investing was complex and intimidating for everyday consumers.\n\nGroww's approach centered on Y Combinator's core principle of \"make something people want.\" The team focused on organic growth, maintained relentless customer focus, and executed with discipline and long-term conviction. They navigated significant challenges including COVID-19 while continuously launching new products. The founders demonstrated what YC describes as \"quiet resilience\" and avoided shortcuts in favor of deliberate, sustainable growth strategies.\n\nThe results were exceptional: Groww became India's dominant digital investing platform serving tens of millions of users and successfully went public. The company consistently exceeded projections and scaled beyond even YC's optimistic expectations. YC partners noted they learned as much from Groww as they taught, highlighting the quality of the management team.\n\nKey takeaways for product managers include the importance of customer-centric product development, the value of organic growth over aggressive scaling, and the power of long-term thinking during product development. Groww's success demonstrates that focusing intensely on user needs while maintaining operational discipline can create lasting competitive advantages in fintech markets."
-  },
-  {
-    "id": "cs-1770369591832-iwhe8g0",
-    "slug": "michael-seibels-legacy-continues-at-yc-transition-to-partner-emeritus",
-    "title": "Michael Seibel's Legacy Continues at YC: Transition to Partner Emeritus",
-    "url": "https://www.ycombinator.com/blog/michael-seibel-partner-emeritus/",
-    "category": "product-launch",
-    "tags": [
-      "startup",
-      "founder",
-      "growth"
-    ],
-    "description": "If you&#x2019;ve been around YC, you know Michael Seibel has been a huge part of it for over a decade. He&#x2019;s done it all - YC Founder (w07, w12), Group Partner, and Managing Director/CEO of the YC accelerator. Along the way, he&#x2019;s helped",
-    "datePublished": "2025-03-20",
-    "source": "Y Combinator Blog",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:51.832Z",
-    "access": "free",
-    "summary": "This case study covers Y Combinator's organizational transition as Michael Seibel, a long-time key figure, moves from an operational role to Partner Emeritus. The challenge addressed is managing leadership succession while preserving institutional knowledge and community relationships. Seibel had been integral to YC for over a decade, serving in multiple capacities from founder to Managing Director/CEO, making his transition a significant organizational shift.\n\nYC's approach focuses on maintaining continuity rather than making a clean break. Instead of a complete departure, Seibel transitions to an emeritus role where he remains available for office hours and community events while stepping back from day-to-day operations and batch management. This allows him to pursue other interests while preserving his connection to the YC ecosystem and founders who rely on his expertise.\n\nThe strategy emphasizes preserving relationships and institutional knowledge while enabling organizational evolution. By keeping Seibel accessible to founders through structured touchpoints, YC maintains access to his experience while creating space for new leadership to emerge in operational roles.\n\nFor product managers, this demonstrates the importance of succession planning that doesn't sacrifice valuable relationships or expertise. When key team members transition, creating emeritus or advisory roles can preserve critical knowledge while enabling change. The approach shows how organizations can evolve leadership structures while maintaining community trust and continuity of service to customers."
   },
   {
     "id": "cs-1770369587234-bkbrvzd",
     "slug": "startups-need-dual-theories-on-distribution-and-productmarket-fit-one-is-not-eno",
     "title": "Startups need dual theories on distribution and product/market fit. One is not enough",
     "url": "https://andrewchen.com/startups-need-dual-theories-on-distribution-and-product-market-fit-one-is-not-enough/",
-    "category": "growth-acquisition",
+    "category": "product-launch",
     "tags": [
       "case study",
       "growth",
       "viral"
     ],
-    "description": "It&#8217;s hard to be a product without a strong theory of distribution Here&#8217;s a common startup situation. A team busts their ass for months building the first version of their product. It&#8217;s almost done. Now a big question emerges &#8212; how do you get the first people to use your produ",
+    "description": "It’s hard to be a product without a strong theory of distribution Here’s a common startup situation. A team busts their ass for months building the first version of their product. It’s almost done. Now a big question emerges — how do you get the first people to use your produ",
     "datePublished": "2024-02-06",
     "source": "Andrew Chen",
     "format": "article",
@@ -3293,25 +3038,6 @@
     "createdAt": "2026-02-06T09:19:47.234Z",
     "access": "free",
     "summary": "This case study addresses a critical challenge facing modern startups: the need to develop both strong product-market fit and effective distribution strategies simultaneously. Andrew Chen argues that with over 9 million mobile apps and a billion websites, technology differentiation alone is no longer sufficient for startup success. Most products succeed or fail based on their ability to find product-market fit combined with a viable distribution strategy.\n\nChen advocates for building distribution directly into the product concept rather than treating it as an afterthought. He provides examples of companies with natural distribution mechanisms: Dropbox's folder sharing feature, Uber's inherent word-of-mouth through shared rides, Substack's creator-driven content sharing, and Zoom's collaborative features that naturally bring in coworkers. The strategy involves starting with low-volume but highly relevant distribution channels (influencers, niche newsletters, events) before gradually moving to higher-volume, more competitive channels like SEO, paid advertising, and viral growth.\n\nKey takeaways for product managers include: 1) Develop distribution hypotheses alongside product development, not after launch, 2) Design distribution mechanisms into the product itself rather than bolting them on later, 3) Start with small, relevant channels before scaling to volume-driven ones, and 4) Recognize that great product-market fit ultimately enables success in expensive, scaled distribution channels by generating organic word-of-mouth that blends with paid marketing efforts. The journey progresses from unscaled but relevant channels to highly scaled distribution, where superior products ultimately dominate."
-  },
-  {
-    "id": "cs-1770369587237-q0rpww6",
-    "slug": "how-i-use-ai-when-blogging-and-writing",
-    "title": "How I use AI when blogging and writing",
-    "url": "https://andrewchen.com/ai-blogging/",
-    "category": "growth-acquisition",
-    "tags": [
-      "marketplace",
-      "network effects"
-    ],
-    "description": "Hi readers, Over the years, I&#8217;ve shared lessons and tips from writing a professional blog &#8212; previously 10 years of professional blogging – what I’ve learned. Recently, I&#8217;ve had some major changes in my workflow, and wanted to share more. Pre-AI blogging workflow My pre-AI workflow ",
-    "datePublished": "2023-08-23",
-    "source": "Andrew Chen",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:47.237Z",
-    "access": "free",
-    "summary": "This case study explores how a professional blogger integrated AI tools, particularly ChatGPT, into their established writing workflow to overcome common content creation challenges. The author, Andrew Chen, addresses key problems many content creators face: writer's block when starting from a blank page, the need for creative brainstorming support, and the time-intensive nature of content production.\n\nChen's approach involves using AI strategically at different stages of the writing process rather than replacing human creativity entirely. He uses ChatGPT to generate initial drafts that serve as starting points rather than final outputs, leveraging the tool's ability to create outlines, topic lists, and thought-provoking questions. The AI acts as a \"non-judgmental brainstorming partner\" that helps generate ideas, with the expectation that only 20% of AI-generated content needs to be useful to provide value. Additionally, he incorporates voice-to-text AI tools for stream-of-consciousness ideation and uses AI for cleanup and tone adjustment at the end of the writing process.\n\nWhile specific metrics aren't provided, the author indicates improved workflow efficiency and reduced friction in the content creation process. Key takeaways for product managers include: AI works best as an augmentation tool rather than a replacement for human expertise, iterative prompting and editing can significantly improve AI output quality, and combining multiple AI tools throughout different workflow stages can compound benefits. The approach demonstrates how professionals can practically integrate emerging AI capabilities while maintaining quality and personal voice."
   },
   {
     "id": "cs-1770369587647-rgcebax",
@@ -3323,7 +3049,7 @@
       "growth",
       "loops"
     ],
-    "description": "This post is the third in an unintentional series on the levers founders reach for when trying to scale their company&#8217;s growth.",
+    "description": "This post is the third in an unintentional series on the levers founders reach for when trying to scale their company’s growth.",
     "datePublished": "2025-06-09",
     "source": "Casey Winters",
     "format": "article",
@@ -3331,25 +3057,6 @@
     "createdAt": "2026-02-06T09:19:47.647Z",
     "access": "free",
     "summary": "This case study addresses a critical challenge faced by scaling startups: when their primary acquisition channel begins to plateau and optimization efforts yield diminishing returns. Casey Winters examines when and how companies should layer on new acquisition channels to achieve the next phase of growth (3x to 10x company value).\n\nWinters outlines four main acquisition channels - virality, sales, paid acquisition, and content - each with specific scaling mechanisms and inherent problems. The key insight is that your first growth channel was likely optimal for a reason, so adding new channels prematurely often fails to deliver meaningful impact. Instead, companies should evaluate whether fundamental changes have occurred since achieving product-market fit: Has scale improved unit economics to support longer payback periods? Has product breadth or user-generated content grown to unlock new distribution surfaces? Have engagement loops boosted retention enough to make new acquisition bets worthwhile?\n\nThe author uses examples from Pinterest and Grubhub to illustrate how companies successfully expanded into multiple channels over time as their scale and product offerings evolved. At Grubhub, increased supply improved conversion rates and frequency, making expensive channels like TV profitable at scale.\n\n**Key takeaways for PMs:** Focus on deepening product value rather than prematurely diversifying channels. New acquisition channels become viable through stronger unit economics, richer content, and improved engagement - not through tactical experimentation. Growth plateaus signal the need for strategic change, not channel proliferation."
-  },
-  {
-    "id": "cs-1770369587648-uuelkb2",
-    "slug": "marketplaces-are-getting-harder-adapt-or-die",
-    "title": "Marketplaces Are Getting Harder. Adapt or Die.",
-    "url": "https://www.caseyaccidental.com/p/marketplaces-are-getting-harder-adapt",
-    "category": "growth-acquisition",
-    "tags": [
-      "growth",
-      "marketplace"
-    ],
-    "description": "New selfcast.",
-    "datePublished": "2024-12-16",
-    "source": "Casey Winters",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:47.648Z",
-    "access": "free",
-    "summary": "This case study examines how evolving platform dynamics are making marketplace growth significantly more challenging, requiring fundamental strategic adaptations. The key problem is that traditional customer acquisition channels that marketplaces relied on—particularly Google organic search and paid advertising—are becoming less effective due to platform algorithm changes and increased competition. Google has shifted from ranking marketplace aggregators to featuring its own marketplace functions, while simultaneously balancing visibility among various business types, resulting in decreased organic impressions for third-party marketplaces.\n\nCasey Winters argues that modern marketplaces must achieve superior mastery of acquisition channels much earlier in their lifecycle—potentially at the seed stage and definitely by Series A—compared to previous generations who could afford moderate competency initially. The strategic approach requires marketplaces to proactively anticipate platform changes and adapt their core products accordingly, rather than simply focusing on geographical or category expansion. For example, shopping marketplaces must emphasize individual product listings over aggregated pages to align with Google's evolving preferences.\n\nThe key takeaway for product managers is that platform changes can fundamentally impact product-market fit itself. Unlike previous marketplace successes like Uber or Airbnb that could mask operational issues through strong product-market fit, the next generation requires near-flawless execution from the start. Growth teams must work closely with product teams to evolve their offerings to leverage changing channel dynamics, making adaptability and precision essential for marketplace success in the current environment."
   },
   {
     "id": "cs-1770369588684-xedshp7",
@@ -3365,301 +3072,17 @@
     "datePublished": "2026-01-26",
     "source": "Stratechery",
     "format": "article",
-    "company": "Various",
+    "company": "TSMC",
     "createdAt": "2026-02-06T09:19:48.684Z",
     "access": "free",
     "summary": "This case study examines TSMC's role as a bottleneck in the AI industry boom and the strategic implications of supply chain dependencies. The key challenge is that while Big Tech companies (Amazon, Microsoft, Google, Meta) are experiencing massive demand for AI infrastructure that exceeds their supply capacity, the constraint isn't power or data centers—it's semiconductor production capacity at TSMC.\n\nThe core issue stems from TSMC's conservative investment approach following the AI revolution. While ChatGPT launched in November 2022 and triggered massive CapEx increases among hyperscalers, TSMC's capital expenditures remained flat and even declined in 2023-2024. This created a significant supply-demand imbalance, as semiconductor fabs take 2-3 years to build. TSMC finally increased CapEx by 37% to $41 billion in the most recent year, with plans for $52-56 billion this year, but these investments won't meaningfully impact supply until 2028-2029.\n\nThe outcome is quantifiable revenue loss across Big Tech, as companies explicitly stated they couldn't monetize existing demand due to chip shortages. TSMC CEO C.C. Wei acknowledged that \"silicon from TSMC is a bottleneck\" according to customers.\n\n**Key PM Takeaway**: In platform-dependent ecosystems, the most conservative player often determines the growth ceiling for the entire industry. Product managers must identify critical supply chain bottlenecks early and work to diversify dependencies or influence capacity planning of key suppliers before demand spikes occur."
-  },
-  {
-    "id": "cs-1770369588909-u85bowq",
-    "slug": "weekly-dose-of-optimism-169",
-    "title": "Weekly Dose of Optimism #169",
-    "url": "https://www.notboring.co/p/weekly-dose-of-optimism-169",
-    "category": "platform-strategy",
-    "tags": [
-      "deep dive",
-      "breakdown",
-      "strategy",
-      "company"
-    ],
-    "description": "BIG WEEK IN SPACE, Poseidon, Vulcan's $1.4B, Antibody Design, Chinese TMSR, Aquarius Economy, Space DJ, and Three Things I enjoyed",
-    "datePublished": "2025-11-07",
-    "source": "Not Boring",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:48.909Z",
-    "access": "free"
-  },
-  {
-    "id": "cs-1770369589071-kdsmhx3",
-    "slug": "lessons-of-a-first-time-fund-manager",
-    "title": "Lessons of a First-Time Fund Manager",
-    "url": "https://www.generalist.com/p/lessons-of-a-first-time-fund-manager",
-    "category": "platform-strategy",
-    "tags": [
-      "company",
-      "strategy"
-    ],
-    "description": "Observations from four years of running Generalist Capital.",
-    "datePublished": "2026-02-05",
-    "source": "The Generalist",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:49.071Z",
-    "access": "free",
-    "summary": "This case study addresses the challenges faced by first-time venture fund managers in establishing viable investment strategies and avoiding common pitfalls. Mario Gabriele reflects on four years of running Generalist Capital, a $15 million fund, sharing insights on the mental and strategic aspects of early-stage fund management.\n\nGabriele's approach emphasizes patience over urgency, advocating for taking 3-4 years to deploy capital rather than the typical 18-24 months. He stresses the importance of outbound sourcing rather than waiting for opportunities, building relationships with founders before formal fundraising rounds, and fighting for maximum allocation in promising companies. His strategy involves looking for paradoxical elements in pitches rather than overly rational presentations, and maintaining conviction when communicating with entrepreneurs to overcome natural disadvantages.\n\nThe outcomes show Generalist Capital performing in the top 10-15% of its vintage, though Gabriele notes it takes 6+ years for true performance validation. Key lessons include being skeptical of early investment urges, not chasing hot deals without substance, and remembering that even top-tier VCs make majority bad investments.\n\nFor product managers, the core takeaways center on decision-making under uncertainty: trust your convictions while remaining open to contrarian viewpoints, build relationships before you need them, focus on long-term value over short-term validation, and avoid letting external urgency override careful evaluation. The emphasis on finding paradoxical opportunities particularly applies to product strategy and market timing decisions."
-  },
-  {
-    "id": "cs-1770369589074-0a2hiou",
-    "slug": "where-have-the-heretics-gone",
-    "title": "Where have the heretics gone?",
-    "url": "https://www.generalist.com/p/mike-maples-2",
-    "category": "platform-strategy",
-    "tags": [
-      "company",
-      "strategy"
-    ],
-    "description": "In our latest letter, Mike Maples Jr. and I explore what apostasy means in the age of AI.",
-    "datePublished": "2025-11-20",
-    "source": "The Generalist",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:49.074Z",
-    "access": "free"
-  },
-  {
-    "id": "cs-1770369590171-3mbb4sn",
-    "slug": "ep95-building-tech-solutions-that-solve-real-problems-vs-just-adding-ai-features",
-    "title": "EP95 Building tech solutions that solve real problems vs just adding AI features",
-    "url": "https://www.productcoalition.com/p/building-tech-solutions-that-solve",
-    "category": "product-launch",
-    "tags": [
-      "lessons from",
-      "product",
-      "retention"
-    ],
-    "description": "Summary",
-    "datePublished": "2025-10-26",
-    "source": "Product Coalition",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:50.171Z",
-    "access": "free",
-    "summary": "This case study explores the challenge of building meaningful AI solutions in legal tech versus simply adding AI features for novelty. Bruno Belcastro-Pinter, lead product manager at Definely, discusses the specific hurdles of developing AI products for lawyers, including overcoming professional skepticism toward AI adoption and navigating the complexities of legal workflows.\n\nBelcastro-Pinter's approach emphasizes deep customer understanding and workflow integration rather than surface-level AI implementation. The strategy focuses on being genuinely customer-centric, addressing lawyers' hesitancy toward AI through education and demonstrable value, and carefully managing legal risks associated with AI integration. The approach involves studying existing legal practices thoroughly before introducing AI enhancements that genuinely improve efficiency rather than disrupting established processes.\n\nKey outcomes include successful client onboarding and retention through effective change management, though specific metrics aren't detailed in the summary. The discussion covers evolving pricing models in legal tech and the importance of measuring success through multiple metrics beyond simple adoption rates.\n\nFor product managers, the primary takeaways include: prioritize understanding customer workflows before implementing AI solutions, develop empathy for users in traditional industries who may be resistant to new technology, focus on solving real problems rather than adding trendy features, and recognize that successful AI integration requires careful risk management and customer education. The case emphasizes that differentiation in crowded markets comes from genuine value creation rather than feature proliferation."
-  },
-  {
-    "id": "cs-1770369587236-jfyg4cg",
-    "slug": "reforge-podcast-2024-predictions-ai-apps-the-future-of-pm-what-we-can-learn-from",
-    "title": "Reforge Podcast: 2024 predictions, AI apps, the future of PM, what we can learn from gaming, and more",
-    "url": "https://andrewchen.com/2024-predictions-podcast/",
-    "category": "growth-acquisition",
-    "tags": [
-      "lessons from",
-      "growth"
-    ],
-    "description": "Dear readers, I was recently interviewed by the great Brian Balfour (CEO/cofounder of Reforge) and Fareed Mosavat (ex-Reforge/Slack/Zynga) which turned into a lively discussion &#8212; I think we could have gone longer! &#8212; which we just published in two parts. You can listen to both parts below",
-    "datePublished": "2024-01-04",
-    "source": "Andrew Chen",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:47.236Z",
-    "access": "free",
-    "summary": "This Reforge podcast features Andrew Chen (Andreessen Horowitz) discussing key predictions and strategies for 2024, with particular focus on AI applications, marketing channels, and lessons from the gaming industry. The discussion addresses several critical challenges facing product managers: the sustainability of AI-driven growth beyond novelty effects, the degradation of marketing channels over time, and the need for defensible growth strategies.\n\nChen emphasizes the \"Law of Shitty Clickthroughs\" - that marketing channel performance inevitably degrades due to saturation and increased usage. His approach to this challenge involves focusing on niche markets to create more defensible growth channels, building organic traction before scaling to higher-volume channels, and developing compelling brand narratives to cut through saturated markets. He advocates for a \"running start\" approach using non-scalable, unique marketing methods to build initial momentum.\n\nThe podcast highlights valuable lessons from the gaming industry, which contrasts with typical tech approaches through its \"anti-MVP\" methodology - extensive development and testing before launch, combined with strong community building and storytelling. Gaming companies excel at creating anticipation and engagement before product launch, demonstrating the power of combining culture with technology.\n\nKey takeaways for product managers include: expect higher churn rates with AI products as novelty wears off, focus on niche markets for sustainable growth, prioritize organic traction development, invest in brand storytelling, and consider gaming industry approaches to community building and pre-launch engagement. The discussion suggests 2024 will see increased demand for product managers alongside more IPOs and M&A activity."
-  },
-  {
-    "id": "cs-1770369587645-75ou3j2",
-    "slug": "superme-10-is-live-introducing-perspective-search",
-    "title": "SuperMe 1.0 is Live. Introducing Perspective Search",
-    "url": "https://www.caseyaccidental.com/p/superme-10-is-live-introducing-perspective",
-    "category": "growth-acquisition",
-    "tags": [
-      "growth"
-    ],
-    "description": "I&#8217;d like to thank many of you for testing SuperMe over the last few months.",
-    "datePublished": "2025-11-11",
-    "source": "Casey Winters",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:47.645Z",
-    "access": "free",
-    "summary": "This case study presents the launch of SuperMe 1.0, an AI-native professional network that addresses the problem of unevenly distributed business expertise. The founders identified that the best practices and knowledge from great operators are trapped in private documents, meetings, and conversations, making valuable insights difficult to discover and access. Traditional professional networks have become ineffective due to meaningless connections, algorithm-driven content that prioritizes virality over substance, and the challenge of self-promotion for experts who aren't natural marketers.\n\nSuperMe's approach centers on creating AI-native profiles that automatically represent users based on their actual work output - writings, talks, notes, and other professional content. The platform eliminates self-promotion friction by letting \"your work speak for you\" through AI representations grounded in real words with no hallucinations. The key innovation is \"Perspective Search,\" which allows users to ask business questions and receive answers from multiple relevant experts simultaneously, mimicking how advice-seeking actually works in professional settings.\n\nThe platform has already facilitated over 30,000 conversations and attracted notable users like product leaders Nikhyl Singhal and Brian Balfour, and growth experts Elena Verna and Adam Fishman. For product managers, the key takeaway is the power of removing friction from value creation - by automating profile building and knowledge sharing, SuperMe addresses the core user pain point of time-consuming self-promotion while making expertise more discoverable and actionable."
-  },
-  {
-    "id": "cs-1770369588900-dr2h8e5",
-    "slug": "weekly-dose-of-optimism-175",
-    "title": "Weekly Dose of Optimism #175",
-    "url": "https://www.notboring.co/p/weekly-dose-of-optimism-175",
-    "category": "platform-strategy",
-    "tags": [
-      "deep dive",
-      "company",
-      "business"
-    ],
-    "description": "New Food Pyramid, Chinese Peptides, Boltz Lab, HALEU $$$, and Rintamaki on Robots",
-    "datePublished": "2026-01-10",
-    "source": "Not Boring",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:48.900Z",
-    "access": "free",
-    "summary": "This weekly newsletter covers multiple innovation stories but lacks the depth and specificity of a traditional product management case study. The content primarily consists of brief commentary on various developments across different industries - food guidelines, peptide markets, and AI biomolecular design - rather than detailed analysis of specific product strategies or execution.\n\nThe most substantive example is Boltz Lab's approach to competing with Google DeepMind's AlphaFold. Boltz addressed the challenge of closed-source AI models limiting scientific research by building their own open-source alternative with minimal resources. Despite having budget for only one training run, they successfully created Boltz-1, which matched AlphaFold3's accuracy while remaining open-source. This led to adoption by top pharmaceutical companies and over 100,000 scientists worldwide, ultimately resulting in a $28M seed round and partnership with Pfizer.\n\nThe key takeaway for product managers is the power of open-source strategy as a competitive differentiator, especially when competing against well-resourced incumbents. Boltz succeeded by prioritizing accessibility and community adoption over proprietary control, demonstrating how resource constraints can drive innovative approaches that ultimately create larger market opportunities.\n\nHowever, the newsletter format provides limited tactical details about product development, user research, or go-to-market execution that would typically characterize a comprehensive product management case study."
-  },
-  {
-    "id": "cs-1770369589073-xy4zr59",
-    "slug": "why-being-a-generalist-vc-is-a-competitive-advantage-aydin-senkut-founder-managi",
-    "title": "Why Being a Generalist VC Is a Competitive Advantage (Aydin Senkut, Founder & Managing Partner at Felicis Ventures)",
-    "url": "https://www.generalist.com/p/why-being-a-generalist-vc-is-a-competitive-advantage",
-    "category": "platform-strategy",
-    "tags": [
-      "lessons from",
-      "company",
-      "strategy"
-    ],
-    "description": "Listen now | Felicis Ventures founder Aydin Senkut on how he built a top VC firm, his 10x decision framework, and why he&#8217;s bullish on AI and automation.",
-    "datePublished": "2025-12-09",
-    "source": "The Generalist",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:49.073Z",
-    "access": "free",
-    "summary": "This case study explores how Aydin Senkut built Felicis Ventures into a top-tier VC firm by embracing a generalist investment strategy when most competitors were specializing. Starting as a first-time fund manager without traditional pedigree, Senkut faced skepticism from LPs who doubted a solo GP could build a lasting franchise. His challenge was proving that broad diversification across markets, stages, and geographies could outperform focused vertical expertise.\n\nSenkut's approach centered on several key principles: maintaining a generalist strategy across all technology sectors, leveraging his international background to identify global winners early, and building large, diversified portfolios (50-70 companies per fund) based on mathematical portfolio construction principles. Rather than viewing rejections as failures, he used them as \"rocket fuel\" to drive stronger conviction in overlooked opportunities. His early experience at Google during its formative years taught him to recognize exponential growth patterns where valuation concerns become secondary to revenue potential.\n\nThe results speak for themselves: Felicis has grown from a $41M first fund to a $900M tenth fund, backing billion-dollar winners including Shopify, Canva, and Crusoe. For product managers, the key takeaway is that diversification and adaptability often trump narrow specialization. Senkut's framework of rapid learning, international perspective, and focus on founder quality over sector expertise demonstrates how breadth of experience can become a competitive moat in identifying transformative opportunities across multiple domains."
-  },
-  {
-    "id": "cs-1770369590171-59dwxd8",
-    "slug": "ep96-designing-for-ai-disruption-how-to-build-resilient-products",
-    "title": "EP96: Designing for AI Disruption: How to Build Resilient Products",
-    "url": "https://www.productcoalition.com/p/designing-for-ai-disruption-how-to",
-    "category": "product-launch",
-    "tags": [
-      "product"
-    ],
-    "description": "Summary",
-    "datePublished": "2025-11-02",
-    "source": "Product Coalition",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:50.171Z",
-    "access": "free",
-    "summary": "This Product Coalition podcast episode addresses the critical challenge of building AI-resilient products in an era of rapid technological disruption. Rachel Wolan, Chief Product Officer at Webflow, discusses how product managers must navigate the complexities of AI integration while maintaining product reliability, brand control, and customer trust. The core problem centers on adapting traditional product development approaches to accommodate AI's transformative impact on workflows, user experiences, and business models.\n\nWolan outlines several strategic approaches for building resilient AI products. Key strategies include implementing robust vendor risk management to ensure service continuity, maintaining strict data privacy and governance protocols, and preserving brand control when AI generates content or experiences. She emphasizes the importance of balancing automation with human creativity, ensuring that AI enhances rather than replaces the human element in design processes. Additionally, she advocates for developing pricing strategies that reflect AI's unique value proposition to customers.\n\nThe discussion reveals that successful AI integration requires product managers to adopt new mindsets and workflows focused on speed and efficiency while maintaining quality standards. Critical takeaways for product managers include: prioritizing discoverability and answer engine optimization for future search behaviors, adopting a \"learn it all\" rather than \"know it all\" mentality, and focusing on fundamental customer needs to build truly resilient products. The conversation underscores that while AI is reshaping product development, the core principles of understanding customers and ensuring reliability remain paramount for long-term success."
-  },
-  {
-    "id": "cs-1770369590171-0k34cb0",
-    "slug": "writing-your-product-coalition-profile-newsletter-a-brief-for-promote-me-members",
-    "title": "Writing Your Product Coalition Profile Newsletter: A Brief for “Promote Me” Members",
-    "url": "https://www.productcoalition.com/p/writing-your-product-coalition-profile",
-    "category": "product-launch",
-    "tags": [
-      "the story of",
-      "product"
-    ],
-    "description": "What We&#8217;re Looking For",
-    "datePublished": "2025-10-31",
-    "source": "Product Coalition",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:50.171Z",
-    "access": "free"
-  },
-  {
-    "id": "cs-1770369590171-of21vwm",
-    "slug": "outstanding-community-writing-from-september",
-    "title": "Outstanding Community Writing from September",
-    "url": "https://www.productcoalition.com/p/septembers-product-management-voices",
-    "category": "product-launch",
-    "tags": [
-      "deep dive",
-      "product"
-    ],
-    "description": "September brought us three articles on AI's impact on product work. Noa Ganot wrote two pieces on AI strategy. Ivan Monteiro delivered a deep dive on human capability in the AI era.",
-    "datePublished": "2025-10-24",
-    "source": "Product Coalition",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:50.171Z",
-    "access": "free"
-  },
-  {
-    "id": "cs-1770369590172-ox4ddbv",
-    "slug": "ep87-inside-the-mind-of-a-global-product-leader-lessons-from-the-front-lines",
-    "title": "EP87 Inside the Mind of a Global Product Leader: Lessons from the Front Lines",
-    "url": "https://www.productcoalition.com/p/ep87-inside-the-mind-of-a-global",
-    "category": "product-launch",
-    "tags": [
-      "lessons from",
-      "product"
-    ],
-    "description": "Summary",
-    "datePublished": "2025-07-21",
-    "source": "Product Coalition",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:50.172Z",
-    "access": "free"
-  },
-  {
-    "id": "cs-1770369591831-bi22zt1",
-    "slug": "billiontoone-goes-public-the-startup-that-made-genetic-testing-universal",
-    "title": "BillionToOne Goes Public — The Startup That Made Genetic Testing Universal",
-    "url": "https://www.ycombinator.com/blog/billiontoone/",
-    "category": "product-launch",
-    "tags": [
-      "startup",
-      "founder",
-      "growth"
-    ],
-    "description": "Today, BillionToOne goes public, becoming YC's fourth publicly traded biotech company. More importantly, they have built one of the most important genetic tests in the U.S. Today, 1 in 11 babies born in the US are tested with BillionToOne's fetal genetic test.",
-    "datePublished": "2025-11-06",
-    "source": "Y Combinator Blog",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:51.831Z",
-    "access": "free",
-    "summary": "BillionToOne addressed a critical gap in prenatal genetic testing by developing a non-invasive alternative to amniocentesis. Before their solution, most genetic abnormalities could only be detected through invasive procedures that were limited to high-risk pregnancies. The founders, PhD students Oguzhan Atay and David Tsao, believed they could create a universal prenatal test by sequencing fetal DNA fragments naturally present in the mother's blood.\n\nTheir approach combined biotech expertise with machine learning to analyze noisy sequencing data from free-floating DNA fragments. Despite biotech's reputation for being expensive, slow, and unpredictable, BillionToOne defied these stereotypes by moving from concept to FDA-approved commercial test in under two years on minimal seed funding. They demonstrated exceptional execution by consistently exceeding revenue targets and successfully pivoting to create COVID-19 diagnostic tests during the pandemic without missing core business goals.\n\nThe results were remarkable: today 1 in 11 babies born in the US are tested with BillionToOne's genetic test, and the company has gone public as Y Combinator's fourth biotech IPO. They've expanded into cancer detection through liquid biopsy technology, proving their platform's versatility across multiple markets.\n\nKey takeaways for product managers include the power of combining deep technical expertise with rapid execution, the importance of maintaining focus during opportunistic pivots, and how consistent delivery against targets builds investor and market confidence even in traditionally unpredictable industries."
-  },
-  {
-    "id": "cs-1770369591831-x62y860",
-    "slug": "meet-ycs-newest-visiting-partners",
-    "title": "Meet YC's Newest Visiting Partners",
-    "url": "https://www.ycombinator.com/blog/ycs-newest-visiting-partners/",
-    "category": "product-launch",
-    "tags": [
-      "startup",
-      "founder",
-      "growth"
-    ],
-    "description": "We're excited to announce that nine exceptional founders are joining us as Visiting Partners at YC: Matt Riley, Harshita Arora, Grey Baker, Christopher Golda, Raphael Schaad, Christina Gilbert, Francois Chaubard, Vivian Shen, and James Evans.",
-    "datePublished": "2025-10-14",
-    "source": "Y Combinator Blog",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:51.831Z",
-    "access": "free",
-    "summary": "**Summary:**\n\nY Combinator announced nine new Visiting Partners, addressing the ongoing challenge of providing experienced mentorship and guidance to early-stage startups during their intensive batch program. This initiative leverages successful alumni founders who have built, scaled, and often exited their companies to support the next generation of entrepreneurs.\n\nThe strategy involves recruiting founders with diverse expertise across key technology sectors including search infrastructure, fintech, developer tools, AI, design-led products, and edtech. Each Visiting Partner brings hands-on experience from building companies that achieved significant scale - from Swiftype's acquisition by Elastic to AtoB raising $125M+ and serving 20,000+ fleets. These partners work alongside YC's General Partners to share \"hard-won insights\" from their entrepreneurial journeys.\n\n**Key Takeaways for Product Managers:**\n\nThis approach demonstrates the value of peer-to-peer learning in product development and startup scaling. The diverse backgrounds of the Visiting Partners highlight how different product categories require specialized knowledge and experience. For PMs, this reinforces the importance of seeking mentorship from those who have navigated similar product challenges, whether in developer tools, consumer apps, or B2B infrastructure. The model also shows how successful product leaders can give back to the ecosystem while potentially identifying new opportunities and staying connected to emerging trends in their respective domains."
-  },
-  {
-    "id": "cs-1770369586134-k4mq7sk",
-    "slug": "product-pass-drop-canva-elevenlabs-manus-factory-amp-railway-framernow-free-with",
-    "title": "Product Pass drop: Canva, ElevenLabs, Manus, Factory, Amp, Railway, Framer—now free with your paid subscription",
-    "url": "https://www.lennysnewsletter.com/p/product-pass-drop-canva-elevenlabs",
-    "category": "product-launch",
-    "tags": [
-      "how",
-      "growth"
-    ],
-    "description": "23 premium tools, over $25,000 in value. The most epic bundle in history just keeps getting better.",
-    "datePublished": "2026-01-27",
-    "source": "Lenny's Newsletter",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:46.134Z",
-    "access": "free"
   },
   {
     "id": "cs-1770369586135-1m6pbaz",
     "slug": "5-questions-to-ask-when-your-product-stops-growing-jason-cohen-2x-unicorn-founde",
     "title": "5 questions to ask when your product stops growing | Jason Cohen (2x unicorn founder)",
     "url": "https://www.lennysnewsletter.com/p/why-your-product-stopped-growing",
-    "category": "product-launch",
+    "category": "growth-acquisition",
     "tags": [
       "lessons from",
       "how",
@@ -3669,57 +3092,18 @@
     "description": "Listen now | WP Engine founder Jason Cohen on how to diagnose stalled growth, why \"too expensive\" is never the real reason customers leave, and the positioning shift that can 8X your revenue",
     "datePublished": "2026-01-25",
     "source": "Lenny's Newsletter",
-    "format": "article",
-    "company": "Various",
+    "format": "podcast",
+    "company": "WP Engine",
     "createdAt": "2026-02-06T09:19:46.135Z",
     "access": "free",
     "summary": "Jason Cohen, four-time founder (including two unicorns like WP Engine) and investor in 60+ startups, presents a methodical five-step framework for diagnosing stalled growth—a common challenge facing most product teams. His systematic approach helps product managers identify the root causes when growth plateaus rather than making assumptions about what's driving the slowdown.\n\nCohen's diagnostic framework examines five critical areas in sequence: logo retention, pricing, net revenue retention (NRR), marketing channels, and target market positioning. He emphasizes that \"too expensive\" is almost never the real reason customers cancel, advocating for improved cancellation surveys that can double response rates to uncover true churn drivers. A key insight is how repositioning the same product can dramatically impact revenue—Cohen shares examples of companies achieving 8x revenue increases through strategic repositioning alone.\n\nThe framework recognizes that growth challenges stem from different sources at different stages, requiring product managers to systematically evaluate each component rather than jumping to solutions. Cohen also introduces the concept of the \"elephant curve\" of growth and discusses when teams should reconsider whether growth is even the right goal for their business stage. For product managers facing stagnant metrics, this structured diagnostic approach provides a clear methodology to identify specific leverage points and avoid common pitfalls in growth strategy."
-  },
-  {
-    "id": "cs-1770369586137-4lycyyu",
-    "slug": "-this-week-on-how-i-ai-claude-code-for-product-managers",
-    "title": "🎙️ This week on How I AI: Claude Code for product managers",
-    "url": "https://www.lennysnewsletter.com/p/this-week-on-how-i-ai-claude-code",
-    "category": "product-launch",
-    "tags": [
-      "how",
-      "growth",
-      "strategy"
-    ],
-    "description": "Your weekly listens from How I AI, part of the Lenny's Podcast Network",
-    "datePublished": "2026-01-19",
-    "source": "Lenny's Newsletter",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:46.137Z",
-    "access": "free",
-    "summary": "This case study explores how Teresa Torres, author of \"Continuous Discovery Habits,\" leverages Claude Code to create a comprehensive productivity system that addresses common workflow friction points for product managers. The primary challenge she tackled was eliminating the overhead and inefficiencies of traditional task management tools, research processes, and writing workflows that often prevent PMs from maintaining consistent productivity habits.\n\nTorres developed a markdown-based system using Claude Code that automates research, manages tasks, and improves writing through lightweight workflows. Her approach centers on creating granular context libraries—small, focused files that help Claude understand her specific needs and preferences. She uses an index file strategy where Claude automatically loads relevant context based on the type of request, and maintains a \"lazy prompting\" system that reduces the cognitive load of interacting with AI. The system automates academic research she never had time for and serves as a personal search engine across her knowledge base.\n\nKey outcomes include dramatically reduced friction in daily workflows—eliminating multiple clicks, browser tabs, and GUI navigation—while maintaining high-quality outputs. For product managers, the critical takeaways include: prioritize speed and friction reduction over feature richness in productivity systems; organize AI context strategically rather than dumping everything into one file; use AI as a reviewer and research partner rather than a replacement for critical thinking; and apply the \"automation vs. augmentation\" framework to decide when AI should handle tasks versus assist with them."
-  },
-  {
-    "id": "cs-1770369587236-59a1bm7",
-    "slug": "when-ai-is-too-verbose-full-of-repetition-and-says-sorry-for-being-an-ai8230",
-    "title": "When AI is too verbose, full of repetition and says sorry for being an AI&#8230;",
-    "url": "https://andrewchen.com/ai-verbose-repetition-sorry/",
-    "category": "growth-acquisition",
-    "tags": [
-      "growth",
-      "network effects"
-    ],
-    "description": "Dear readers, I was triggered to write this post because ChatGPT apologies way too much, takes too long to get into the meat of an answer, and I wanted to fix that. This came up because like many of you, I&#8217;ve been trying to incorporate ChatGPT into my workflows &#8212; both at my job, and [&#8",
-    "datePublished": "2023-09-30",
-    "source": "Andrew Chen",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:47.236Z",
-    "access": "free",
-    "summary": "This case study addresses the challenge of AI applications experiencing high user acquisition but struggling with retention, alongside practical issues with AI tool usability. Andrew Chen identifies that many AI-powered apps generate initial excitement and growth due to novelty, but suffer from high churn rates as users quickly abandon these tools.\n\nChen's approach involves both tactical optimizations and strategic insights. On the tactical side, he demonstrates how to improve ChatGPT's usefulness through custom instructions that eliminate verbose, apologetic responses and add follow-up questions to extend conversations. He also shows integration techniques like adding ChatGPT to Apple Watch shortcuts for faster access. Strategically, he analyzes the broader AI app ecosystem, noting that most are simple API wrappers lacking differentiation or stickiness.\n\nThe key insight for product managers is that AI applications follow familiar growth patterns seen in previous technology waves (web 2.0, mobile). While current AI apps benefit from novelty-driven acquisition, long-term success will depend on traditional retention metrics like D1/D7/D30 and network effects. Apps that merely wrap existing AI APIs without creating sustainable user engagement or integrating into existing workflows will likely fail as the novelty wears off.\n\nProduct managers should focus on building AI features that integrate into users' existing workflows, create network effects, and provide genuine utility beyond the initial \"wow factor.\" Success will ultimately be measured by retention rather than just growth."
   },
   {
     "id": "cs-1770369587646-ibli9eh",
     "slug": "when-agents-attack-how-ai-collapses-and-rebuilds-marketplace-moats",
     "title": "When Agents Attack: How AI Collapses and Rebuilds Marketplace Moats",
     "url": "https://www.caseyaccidental.com/p/when-agents-attack-how-ai-collapses",
-    "category": "growth-acquisition",
+    "category": "marketplace-dynamics",
     "tags": [
       "growth",
       "marketplace"
@@ -3743,7 +3127,7 @@
       "growth",
       "marketplace"
     ],
-    "description": "This post is the fourth post in an unintentional series on the levers founders reach for when trying to scale their company&#8217;s growth.",
+    "description": "This post is the fourth post in an unintentional series on the levers founders reach for when trying to scale their company’s growth.",
     "datePublished": "2025-06-16",
     "source": "Casey Winters",
     "format": "article",
@@ -3753,48 +3137,11 @@
     "summary": "This case study examines a common growth challenge: when startups hit plateaus in demand capture channels and consider brand marketing as a solution. Casey Winters argues that founders often misunderstand the role and timing of brand marketing in growth strategies.\n\nThe core problem occurs when startups exhaust high-intent channels like search after achieving initial product-market fit. Founders typically attribute slowing growth to awareness or positioning issues, believing that better brand marketing will unlock significant growth. However, Winters distinguishes between \"demand capture\" (reaching people already searching for solutions) and \"demand creation\" (interrupting people to create new demand), noting that software companies rarely succeed with the latter approach early in their lifecycle.\n\nThe recommended approach is counterintuitive: avoid brand marketing until much later stages. Instead of pursuing awareness campaigns or positioning exercises, startups should focus on optimizing demand capture channels and treating all marketing like performance marketing with measurable payback periods. Brand marketing should only be considered at massive scale, typically post-IPO, when competition has caught up on price and value propositions.\n\nKey takeaways for product managers include: awareness is rarely the real problem for startups; positioning issues usually indicate weak product-market fit rather than messaging problems; and brand marketing works as a \"force multiplier, not a life preserver.\" PMs should exhaust high-intent channels, measure every marketing dollar for performance, and focus on making their product the obvious choice rather than the loudest voice in the market."
   },
   {
-    "id": "cs-1770369587647-ueelh90",
-    "slug": "have-you-ever-wanted-to-jam-with-me-on-a-problem-preview-my-new-product-to-see-h",
-    "title": "Have You Ever Wanted to Jam With Me on a Problem? Preview My New Product to See How.",
-    "url": "https://www.caseyaccidental.com/p/have-you-ever-wanted-to-jam-with",
-    "category": "growth-acquisition",
-    "tags": [
-      "growth",
-      "marketplace"
-    ],
-    "description": "Have you ever wanted to ask me a question or get my thoughts on a growth, product or marketplace problem?",
-    "datePublished": "2025-03-17",
-    "source": "Casey Winters",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:47.647Z",
-    "access": "free"
-  },
-  {
-    "id": "cs-1770369587648-gyulv0w",
-    "slug": "navigating-career-decisions-in-the-ai-age",
-    "title": "Navigating Career Decisions in the AI Age",
-    "url": "https://www.caseyaccidental.com/p/navigating-career-decisions-in-the",
-    "category": "growth-acquisition",
-    "tags": [
-      "growth",
-      "loops"
-    ],
-    "description": "I want to talk about evaluating job offers during the current landscape where AI is changing everything.",
-    "datePublished": "2025-02-07",
-    "source": "Casey Winters",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:47.648Z",
-    "access": "free",
-    "summary": "Casey Winters addresses the challenge of making strategic career decisions in the rapidly evolving AI landscape, where professionals are uncertain about which opportunities will provide long-term value versus short-term growth. The core problem is that many AI companies are achieving impressive early revenue milestones ($10-100M ARR) faster than ever before, but this initial success doesn't guarantee durability or career advancement potential.\n\nWinters recommends evaluating opportunities through a long-term lens, focusing on whether companies have \"iconic\" potential rather than just current growth metrics. He emphasizes assessing whether companies control their own growth loops or rely primarily on word-of-mouth, which typically diminishes as technological change slows. The strategy involves joining companies that are actively adapting their workflows to leverage AI tools (like engineers using coding assistants such as Cursor) rather than those sitting on the sidelines during this transformation.\n\nKey takeaways for product managers include: prioritize companies with sustainable competitive advantages over those with impressive but potentially fleeting growth; consider the reputational impact of career choices, as working at \"iconic\" companies provides lasting professional leverage; and ensure your skills and the company's practices align with future market demands. Winters notes that even if a well-reasoned decision at a promising AI company doesn't pan out, the market will view the decision-making process favorably, whereas joining obviously declining companies reflects poorly on judgment."
-  },
-  {
     "id": "cs-1770369587648-vk3bb44",
     "slug": "effective-ma-strategies-for-marketplace-growth",
     "title": "Effective M&A Strategies for Marketplace Growth",
     "url": "https://www.caseyaccidental.com/p/effective-m-and-a-strategies-for",
-    "category": "growth-acquisition",
+    "category": "marketplace-dynamics",
     "tags": [
       "growth",
       "marketplace"
@@ -3813,7 +3160,7 @@
     "slug": "the-importance-of-compounding-in-marketplaces",
     "title": "The Importance of Compounding in Marketplaces",
     "url": "https://www.caseyaccidental.com/p/the-importance-of-compounding-in",
-    "category": "growth-acquisition",
+    "category": "marketplace-dynamics",
     "tags": [
       "growth",
       "marketplace"
@@ -3832,7 +3179,7 @@
     "slug": "marketing-attribution-for-scaling-startups",
     "title": "Marketing Attribution for Scaling Startups",
     "url": "https://www.caseyaccidental.com/p/marketing-attribution-for-scaling",
-    "category": "growth-acquisition",
+    "category": "data-driven",
     "tags": [],
     "description": "I want to discuss a topic that every marketer and data analyst loves: attribution.",
     "datePublished": "2024-10-23",
@@ -3842,22 +3189,6 @@
     "createdAt": "2026-02-06T09:19:47.648Z",
     "access": "free",
     "summary": "Casey Winters addresses the complex challenge of marketing attribution for scaling startups, particularly in today's environment where multi-device usage and privacy regulations (GDPR, Apple/Google changes) make tracking customer acquisition sources increasingly difficult. Understanding where users come from and what prompts them to convert is critical for sustainable growth but requires sophisticated data collection and analysis.\n\nThe recommended approach involves gathering comprehensive data from multiple sources including browser headers, deep link providers (Adjust, Appsflyer, Branch), post-signup surveys, paid marketing platforms, UTM parameters, and promo codes. This data should be stored in a centralized database without overwriting previous entries. Winters advocates for a rules-based attribution model that ranks data sources by reliability, prioritizing UTM parameters, deep links, and browser headers in order of confidence. The framework focuses on three attribution types: aggregate (overall channel performance), individual (specific user journeys), and session-based (understanding specific visit sources).\n\nKey takeaways for product managers include implementing attribution systems after achieving product-market fit, avoiding the \"direct traffic\" fallback by statistically applying survey responses to estimate true sources, and starting with simpler models before evolving to more sophisticated approaches. The ability to accurately attribute users to channels enables better lifetime value analysis by source, allowing for differentiated cost-per-acquisition targets and more efficient marketing spend allocation across channels."
-  },
-  {
-    "id": "cs-1770369587649-xwjve60",
-    "slug": "i-want-my-corners",
-    "title": "I Want My Corners",
-    "url": "https://www.caseyaccidental.com/p/i-want-my-corners",
-    "category": "growth-acquisition",
-    "tags": [],
-    "description": "I work with a lot of product leaders and product managers that have direct access to CEOs, founders, or other leaders that are much more senior than them.",
-    "datePublished": "2024-09-16",
-    "source": "Casey Winters",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:47.649Z",
-    "access": "free",
-    "summary": "This case study addresses a common challenge product managers face: how to handle seemingly irrational requests from senior executives, founders, or CEOs that don't align with current strategy or prioritization frameworks. Casey Winters uses an analogy from HBO's \"The Wire\" to illustrate this dynamic, where a drug lord demands control of street corners despite his lieutenant's logical arguments about business evolution and strategy.\n\nWinters proposes the \"corners\" framework as a practical approach for product managers. Rather than continuously pushing back on executive requests that seem illogical, PMs should recognize that senior leaders may have insights, information, or strategic considerations they cannot or will not share. The recommended strategy is to internally label these requests as \"corners\" - acknowledging that while the reasoning may not be fully transparent, there's likely valid strategic thinking behind the decision that warrants execution.\n\nThe key takeaway for product managers is to balance healthy skepticism with strategic trust. While PMs should use traditional techniques like showing current prioritization to help executives self-evaluate their requests, they should also be prepared to execute on \"corner\" requests without full context. Winters emphasizes that if this pattern becomes excessive, it may indicate poor leadership and warrant finding a new role. However, occasional \"corners\" should be respected as part of the executive decision-making process that PMs may not have complete visibility into."
   },
   {
     "id": "cs-1770369588464-mqjmxfi",
@@ -3888,7 +3219,7 @@
       "product",
       "teams"
     ],
-    "description": "From what I can tell, more companies than ever before are working on transforming to the product model.&#160; I don’t know all the reasons for this, but I do know some of them.&#160;&#160; I’m seeing company boards taking a more active role in pushing the CEO in this direction.&#160; Their interest ",
+    "description": "From what I can tell, more companies than ever before are working on transforming to the product model. I don’t know all the reasons for this, but I do know some of them. I’m seeing company boards taking a more active role in pushing the CEO in this direction. Their interest",
     "datePublished": "2025-07-14",
     "source": "SVPG (Marty Cagan)",
     "format": "article",
@@ -3898,365 +3229,15 @@
     "summary": "This article addresses the critical challenge of successfully implementing pilot teams when transforming organizations from traditional feature teams to the product operating model. Many companies are pursuing this transformation due to board pressure around valuation and the existential threat/opportunity of generative AI, but the political complexities of organizational change often dermine these efforts.\n\nMarty Cagan outlines a strategic approach for pilot team success focusing on three key elements. First, staffing should be carefully hand-picked rather than using \"average\" team members - strong product leaders should select high-potential individuals or bring in external talent to create a bar-raising example. The ideal pilot team includes a strong product manager, product designer, experienced engineering tech lead, and 1-2 additional engineers. Second, problem selection requires finding the sweet spot between impressive and achievable - something that demonstrates clear superiority over the old model without setting the team up for failure through excessive dependencies or unrealistic scope.\n\nThe pilot team serves as an \"MVP for transformation,\" allowing organizations to prove the product model's effectiveness quickly (1-2 quarters), inexpensively (1-2 teams), and safely (without risking core revenue). Key takeaways for product managers include: prioritize team composition over convenience, collaborate with stakeholders on problem identification while maintaining solution autonomy, focus on measurable business outcomes rather than specific numerical targets, and ensure the pilot demonstrates capabilities that would be unlikely under the previous operating model."
   },
   {
-    "id": "cs-1770369588464-s3h8q3f",
-    "slug": "product-in-the-ai-era",
-    "title": "Product in the AI Era",
-    "url": "https://www.svpg.com/product-in-the-ai-era/",
-    "category": "product-launch",
-    "tags": [
-      "product",
-      "teams"
-    ],
-    "description": "As generative AI continues to evolve, SVPG is focused on understanding its impact on product teams and practices. Below is a curated list of our content on various aspects of AI in product development. This page will be updated regularly when SVPG publishes new content on AI related topics. SVPG Art",
-    "datePublished": "2025-05-29",
-    "source": "SVPG (Marty Cagan)",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:48.464Z",
-    "access": "free"
-  },
-  {
-    "id": "cs-1770369588684-g7ytlya",
-    "slug": "202604-netflix-luka-and-life-in-la-la-land",
-    "title": "2026.04: Netflix, Luka, and Life in La La Land",
-    "url": "https://stratechery.com/2026/netflix-luka-and-life-in-la-la-land/",
-    "category": "platform-strategy",
-    "tags": [
-      "growth story"
-    ],
-    "description": "The best Stratechery content from the week of January 19, 2025, including Netflix questions, what TSMC means to AI, and some basketball",
-    "datePublished": "2026-01-23",
-    "source": "Stratechery",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:48.684Z",
-    "access": "free"
-  },
-  {
-    "id": "cs-1770369588894-wfit5zh",
-    "slug": "weekly-dose-of-optimism-178",
-    "title": "Weekly Dose of Optimism #178",
-    "url": "https://www.notboring.co/p/weekly-dose-of-optimism-178",
-    "category": "platform-strategy",
-    "tags": [
-      "company",
-      "growth"
-    ],
-    "description": "Neuralink, Pancreatic Cancer, AlphaGenome, Project Genie, Life Bio, Silver Linings + a whole lot of Extra Dose",
-    "datePublished": "2026-01-30",
-    "source": "Not Boring",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:48.894Z",
-    "access": "free",
-    "summary": "This newsletter covers multiple breakthrough developments in biotechnology and AI, highlighting how companies are tackling some of humanity's most challenging problems through innovative platform strategies and long-term R&D investments.\n\n**Key Problems Addressed:** The cases span critical challenges including paralysis (Neuralink's brain-computer interfaces), pancreatic cancer treatment, genomic understanding limitations, and aging-related diseases. Each represents a massive market opportunity with significant technical barriers that required years of foundational research and regulatory navigation.\n\n**Strategic Approaches:** The companies demonstrated several key strategies: Neuralink scaled from one patient to 21 participants in two years while developing multiple product lines (Telepathy, Blindsight); Spanish researchers used combination therapy to prevent cancer resistance mechanisms; DeepMind created unified AI models that replace multiple specialized tools; and Life Biosciences translated academic research into FDA-approved human trials.\n\n**Key PM Takeaways:** These cases illustrate the power of platform thinking - building foundational capabilities that enable multiple applications (DeepMind's genomics AI, Neuralink's brain interface technology). Success required balancing ambitious long-term vision with incremental validation through real user outcomes. Companies that could sustain years of investment before monetization (often backed by \"monopoly money\" from other successful products) achieved breakthrough results. The importance of regulatory strategy, user-centric development (focusing on human stories and real outcomes), and open-sourcing technology to accelerate ecosystem adoption are also critical lessons for product managers in deep tech domains."
-  },
-  {
-    "id": "cs-1770369588900-t6gc75p",
-    "slug": "many-small-steps-for-robots-one-giant-leap-for-mankind",
-    "title": "Many Small Steps for Robots, One Giant Leap for Mankind",
-    "url": "https://www.notboring.co/p/robot-steps",
-    "category": "platform-strategy",
-    "tags": [
-      "strategy",
-      "company",
-      "business"
-    ],
-    "description": "A Co-Written Essay with Evan Beard",
-    "datePublished": "2026-01-16",
-    "source": "Not Boring",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:48.900Z",
-    "access": "free",
-    "summary": "This essay contrasts two fundamental approaches to robotics product development: the \"Giant Leap\" strategy versus incremental progress through \"Small Steps.\" The key challenge addressed is how to build viable robotics companies in a market where most funding flows to moonshot projects promising general AI robots that can perform any task, while practical deployment remains limited.\n\nStandard Bots, co-founded by Evan Beard, represents the \"Small Steps\" approach. Instead of pursuing general-purpose humanoid robots, they focus on AI-native industrial robots for manufacturing and logistics. Their strategy involves building a full-stack solution that enables average manufacturing workers to train robot AI models through accessible data collection, annotation, and deployment tools. They deliberately target the middle ground between simple automation (repetitive motion replay) and full autonomy (general physical intelligence), where significant economic value exists today.\n\nThe core insight is understanding the \"gradient of variability\" - the spectrum of complexity in real-world robotic tasks based on factors like environment conditions, task complexity, human interaction requirements, and error recovery needs. Rather than waiting for a breakthrough that enables robots to handle maximum variability, Standard Bots systematically expands their robots' operational design domain through real-world deployments.\n\nFor product managers, the key takeaway is that successful platform strategies often involve resisting the allure of the largest addressable market in favor of building sustainable businesses in underserved segments. Early customer deployment provides crucial learning about where your solution breaks down, enabling systematic capability expansion rather than hoping for technological breakthroughs."
-  },
-  {
-    "id": "cs-1770369588908-t5yqou1",
-    "slug": "weekly-dose-of-optimism-171",
-    "title": "Weekly Dose of Optimism #171",
-    "url": "https://www.notboring.co/p/weekly-dose-of-optimism-171",
-    "category": "platform-strategy",
-    "tags": [
-      "the story of",
-      "deep dive",
-      "strategy",
-      "company",
-      "business"
-    ],
-    "description": "General Control, Prometheus, Gemini 3, &#960;*0.6 & Sunday Act-1, Rainmaker, Artifacts, Regulation",
-    "datePublished": "2025-11-21",
-    "source": "Not Boring",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:48.908Z",
-    "access": "free"
-  },
-  {
-    "id": "cs-1770369588909-jj7tqnb",
-    "slug": "the-company-as-a-machine-for-doing-stuff",
-    "title": "The Company as a Machine for Doing Stuff",
-    "url": "https://www.notboring.co/p/the-company-as-a-machine-for-doing",
-    "category": "platform-strategy",
-    "tags": [
-      "deep dive",
-      "company"
-    ],
-    "description": "You have the right to work only but never to its fruits.",
-    "datePublished": "2025-11-11",
-    "source": "Not Boring",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:48.909Z",
-    "access": "free",
-    "summary": "This essay explores why most startups fail to become truly impactful companies, arguing that the key differentiator is whether founders and teams are genuinely passionate about the work itself rather than pursuing wealth and status.\n\nThe author identifies that many startups are created as \"vehicles for status and wealth\" rather than genuine missions. He proposes the \"Lottery Test\" as a strategy for identifying promising companies: if founders and employees won a billion dollars tomorrow, would they continue doing the same work or abandon it for something else? Companies that pass this test treat the business as \"a machine for doing stuff\" - enabling founders to pursue their true passions at scale with like-minded people.\n\nThe essay highlights several examples, including Somos Internet's founder who views his company as the infrastructure to build what he's truly passionate about, and Cursor where employees reportedly never discuss getting rich despite rising valuations. These companies demonstrate teams working for the work itself rather than financial outcomes.\n\n**Key takeaways for product managers:** Focus on mission alignment when building teams - hire people who would do the work even if they didn't need the money. Evaluate your own motivations and those of your team using the Lottery Test. The most successful products emerge when teams are genuinely obsessed with solving the problem rather than capturing its financial rewards. Companies built around authentic passion tend to have longer-term vision and greater resilience than those motivated primarily by financial outcomes."
-  },
-  {
-    "id": "cs-1770369592250-mxwklhi",
-    "slug": "partnering-with-withcoverage-insurance-as-it-should-be",
-    "title": "Partnering with WithCoverage: Insurance As It Should Be",
-    "url": "https://sequoiacap.com/article/partnering-with-withcoverage-insurance-as-it-should-be/",
-    "category": "growth-acquisition",
-    "tags": [
-      "breakdown"
-    ],
-    "description": "The post Partnering with WithCoverage: Insurance As It Should Be appeared first on Sequoia Capital.",
-    "datePublished": "2026-01-13",
-    "source": "Sequoia",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:52.250Z",
-    "access": "free",
-    "summary": "WithCoverage identified a fundamental problem in the business insurance market: traditional brokers operate with misaligned incentives, charging high commissions (up to 30%) while delivering poor service through manual processes relying on emails and PDFs. Most businesses outside the Fortune 2000 lack dedicated risk managers and must accept annual premium increases while being simultaneously overcharged and underinsured.\n\nThe company's approach centers on combining AI technology with industry expertise to democratize comprehensive risk management. Their AI audit engine analyzes business policies and operations to identify gaps that traditional brokers miss, delivering line-by-line breakdowns of potential savings and risks during initial customer calls. They replaced the traditional commission-based model with transparent fees and built a unified digital platform to streamline operations. Product and engineering teams work directly alongside risk specialists to ensure the technology captures the nuanced decision-making required for effective risk management.\n\nThe results demonstrate significant customer value creation, with savings up to 30% on total insurance budgets (representing up to seven figures for some clients). Customer testimonials highlight dramatically improved service quality, and hundreds of companies across sectors have already switched to the platform. The company is rapidly expanding into new verticals from construction to aerospace.\n\n**Key takeaway for PMs**: Applied AI success requires deep domain expertise embedded in product development. When disrupting traditional industries, focus on realigning incentives with customer needs rather than just digitizing existing processes."
-  },
-  {
-    "id": "cs-1770369590171-r7mhtgr",
-    "slug": "ep100-operational-clarity-how-to-make-digital-change-visible-measurable-scalable",
-    "title": "EP100 Operational Clarity: How to Make Digital Change Visible, Measurable & Scalable",
-    "url": "https://www.productcoalition.com/p/ep-100-operational-clarity-how-to",
-    "category": "product-launch",
-    "tags": [
-      "product",
-      "growth"
-    ],
-    "description": "Summary",
-    "datePublished": "2026-02-05",
-    "source": "Product Coalition",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:50.171Z",
-    "access": "free"
-  },
-  {
-    "id": "cs-1770369590171-0175hqs",
-    "slug": "ep93-monetize-this-how-you-can-turn-data-ai-and-innovation-into-revenue",
-    "title": "EP93 Monetize This! How you can turn data, AI, and innovation into revenue.",
-    "url": "https://www.productcoalition.com/p/monetize-this-how-you-can-turn-data",
-    "category": "product-launch",
-    "tags": [
-      "product",
-      "growth"
-    ],
-    "description": "Unlock revenue growth insights with Nicole Segerer: Register for success!",
-    "datePublished": "2025-10-05",
-    "source": "Product Coalition",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:50.171Z",
-    "access": "free",
-    "summary": "This Product Coalition podcast episode addresses the critical challenge of effective software monetization in an era where AI introduces new costs and complexity while traditional pricing models often fail to capture customer value. The discussion focuses on how product managers can navigate evolving monetization landscapes while balancing technical innovation with revenue growth.\n\nThe approach emphasized centers on data-driven monetization strategies built around usage intelligence and customer value understanding. Key strategies include implementing usage tracking before making pricing changes, developing hybrid pricing models that combine different approaches, and fostering cross-functional collaboration between product, engineering, and business teams. The conversation highlights the importance of securing executive buy-in for new monetization models and focusing on customer value delivery rather than feature quantity.\n\nWhile specific quantitative outcomes aren't detailed, the episode provides actionable frameworks for product managers. Key takeaways include: prioritizing usage intelligence as foundational for effective pricing strategies, ensuring cross-team collaboration is embedded in monetization efforts, and recognizing that AI features require careful cost-benefit analysis to maintain profitability. The discussion also emphasizes that legacy industries face particular challenges in adopting modern monetization approaches, requiring tailored strategies. Product managers are advised to balance technical skill development with business acumen and to view monetization as an ongoing strategic process rather than a one-time pricing decision."
-  },
-  {
-    "id": "cs-1770369591831-wiahwyt",
-    "slug": "adding-canada-back-to-our-list-of-accepted-countries-of-incorporation",
-    "title": "Adding Canada Back to Our List of Accepted Countries of Incorporation",
-    "url": "https://www.ycombinator.com/blog/adding-canada-back/",
-    "category": "product-launch",
-    "tags": [
-      "startup",
-      "founder"
-    ],
-    "description": "After hearing feedback from Canadian founders in our network, we are adding Canada back to our list of accepted countries of incorporation.",
-    "datePublished": "2026-02-05",
-    "source": "Y Combinator Blog",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:51.831Z",
-    "access": "free",
-    "summary": "Y Combinator faced a policy challenge regarding which countries of incorporation they would accept for startups in their accelerator program. They had previously removed Canada from their list of accepted countries (US, Canada, Cayman, and Singapore) after observing that their top-performing Canadian companies consistently reincorporated in the US. This pattern suggested that US incorporation provided strategic advantages, particularly easier access to investor capital during Demo Day presentations.\n\nHowever, YC recognized that this policy created unintended messaging problems and barriers for Canadian entrepreneurs. Despite having dozens of Canadian startups in each cohort and hundreds of Canadian founders in their alumni network (including YC co-founder Trevor Blackwell), the exclusion of Canadian incorporation could be interpreted as YC no longer supporting Canadian startups or founders.\n\nYC's solution was to reverse their policy decision and restore Canada to their list of accepted countries of incorporation. This approach balanced their data-driven observations about incorporation advantages with their commitment to supporting diverse founders regardless of geography.\n\n**Key takeaways for product managers:** This case illustrates the importance of considering unintended consequences when making policy changes based on user behavior data. While the data showed Canadian companies eventually reincorporated in the US, removing Canada entirely created unnecessary friction and sent the wrong message to a valuable user segment. Sometimes the optimal solution is to accept suboptimal initial choices while maintaining accessibility, rather than over-optimizing based on downstream patterns."
-  },
-  {
-    "id": "cs-1770369591831-v704y0o",
-    "slug": "2026-demo-day-dates",
-    "title": "2026 Demo Day Dates",
-    "url": "https://www.ycombinator.com/blog/2026-demo-days/",
-    "category": "product-launch",
-    "tags": [
-      "startup",
-      "founder"
-    ],
-    "description": "We’re excited to share the Demo Day dates for 2026 so founders, investors, and our broader community can plan ahead.",
-    "datePublished": "2025-12-18",
-    "source": "Y Combinator Blog",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:51.831Z",
-    "access": "free"
-  },
-  {
-    "id": "cs-1770369591832-8l1iuak",
-    "slug": "yc-x-coinbase-rfs-build-onchain",
-    "title": "YC x Coinbase RFS: Build Onchain",
-    "url": "https://www.ycombinator.com/blog/build-onchain/",
-    "category": "product-launch",
-    "tags": [
-      "startup",
-      "founder"
-    ],
-    "description": "We are entering the era of Fintech 3.0.\n\nRegulatory clarity, growing consumer adoption, and low-cost chains have paved the way for a golden age of building in crypto — and at YC, Base, and Coinbase, we want to fund builders to seize this moment.",
-    "datePublished": "2025-09-23",
-    "source": "Y Combinator Blog",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:51.832Z",
-    "access": "free",
-    "summary": "This Y Combinator and Coinbase Request for Startups (RFS) identifies the transition from traditional fintech to \"Fintech 3.0\" - a new financial system built entirely onchain. The key challenge addressed is that while blockchain infrastructure has matured with low-cost chains, stablecoins, and user-friendly wallets, regulatory uncertainty has prevented widespread adoption of onchain financial applications in the US.\n\nThe strategy focuses on three main areas of opportunity following recent regulatory clarity: stablecoins for instant global payments, tokenization of real-world assets for broader accessibility, and onchain apps/AI agents with native wallet integration. The approach leverages stablecoins' proven success (trillions in transaction volume) as a foundation, then expands to tokenize traditionally illiquid assets like real estate, startup equity, and loans. Examples include YC alumni processing millions in payments across Latin America and companies like Courtyard tokenizing physical collectibles.\n\nEarly results show strong market validation, with stablecoin market cap growing $30+ billion since the GENIUS Act and major retailers expressing interest in launching their own stablecoins. Companies like El Dorado have processed $200M for nearly 1M users, demonstrating real demand.\n\n**Key takeaways for PMs:** Focus on regulatory-compliant onchain financial products, prioritize stablecoin integration for instant settlements and reduced fees, consider tokenization to unlock liquidity in traditionally illiquid assets, and explore AI agents with wallet functionality for enhanced user experiences in the emerging onchain economy."
-  },
-  {
-    "id": "cs-1770369591832-t7kvcdl",
-    "slug": "ankit-gupta-joins-yc-as-general-partner-bringing-deep-ml-expertise",
-    "title": "Ankit Gupta Joins YC as General Partner, Bringing Deep ML Expertise",
-    "url": "https://www.ycombinator.com/blog/welcome-ankit/",
-    "category": "product-launch",
-    "tags": [
-      "startup",
-      "founder"
-    ],
-    "description": "We&#x2019;re thrilled to announce that Ankit Gupta is joining YC as our newest General Partner.Ankit has already worked with dozens of YC founders as a visiting partner in recent batches. He has a rare blend of deep machine learning expertise and firsthand startup experience that make him",
-    "datePublished": "2025-09-12",
-    "source": "Y Combinator Blog",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:51.832Z",
-    "access": "free",
-    "summary": "Y Combinator addressed the challenge of providing specialized mentorship for AI startups by strategically expanding their partnership team with deep technical expertise. As AI companies increasingly dominate the startup landscape, YC recognized the need for partners who combine both academic research background and hands-on founder experience in machine learning applications.\n\nYC's approach involved recruiting Ankit Gupta as a General Partner, leveraging his unique dual perspective as both a successful founder and ML researcher. Gupta co-founded Reverie Labs (YC W18), a biotech company that applied machine learning to drug discovery, and brought academic credentials including published research at top-tier conferences like ICML. His track record spans the complete startup journey from founding through acquisition, as Reverie was acquired by Ginkgo Bioworks in 2024. Additionally, YC strategically positioned him in Cambridge, Massachusetts, re-establishing their presence near Harvard and MIT's talent ecosystem.\n\n**Key takeaways for product managers:** First, when scaling teams in emerging technology areas, prioritize candidates with both theoretical knowledge and practical execution experience. Second, geographic diversification of expertise can provide access to specialized talent pools and innovation hubs. Finally, successful mentorship in technical domains requires credibility that comes from having navigated similar challenges firsthand—particularly valuable when advising founders working on cutting-edge technologies where academic research directly translates to product development."
-  },
-  {
-    "id": "cs-1770369591832-2fi8w0m",
-    "slug": "dalton-caldwells-move-to-partner-emeritus",
-    "title": "Dalton Caldwell’s Move to Partner Emeritus",
-    "url": "https://www.ycombinator.com/blog/dalton-caldwell-partner-emeritus/",
-    "category": "product-launch",
-    "tags": [
-      "startup",
-      "founder"
-    ],
-    "description": "After 12+ years, 25 batches, and working with more than a thousand startups, Dalton Caldwell is transitioning to Partner Emeritus at YC.Dalton joined YC in 2011 and has contributed in a number of roles over the years, most recently as a Managing Partner. During his time here, he worked",
-    "datePublished": "2025-06-12",
-    "source": "Y Combinator Blog",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:51.832Z",
-    "access": "free"
-  },
-  {
-    "id": "cs-1770369591832-v32frxy",
-    "slug": "welcoming-jon-xu-and-andrew-miklas-as-ycs-newest-general-partners",
-    "title": "Welcoming Jon Xu and Andrew Miklas as YC’s Newest General Partners",
-    "url": "https://www.ycombinator.com/blog/welcome-jon-and-andrew/",
-    "category": "product-launch",
-    "tags": [
-      "startup",
-      "founder"
-    ],
-    "description": "Over the last few batches, visiting partners Jon Xu and Andrew Miklas have become two of the most trusted voices in the YC community. They were both founders in YC’s Summer 2010 batch, and now, 15 years and two industry-shaping companies later, they’re back in a new role: General Partners at YC.",
-    "datePublished": "2025-05-21",
-    "source": "Y Combinator Blog",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:51.832Z",
-    "access": "free"
-  },
-  {
-    "id": "cs-1770369591832-lgq2z9p",
-    "slug": "tyler-bosmeny-built-clever-into-a-500m-companynow-hes-helping-yc-founders-do-the",
-    "title": "Tyler Bosmeny built Clever into a $500M company–now he’s helping YC founders do the same as General Partner",
-    "url": "https://www.ycombinator.com/blog/welcome-tyler/",
-    "category": "product-launch",
-    "tags": [
-      "startup",
-      "founder"
-    ],
-    "description": "We’re thrilled to welcome Tyler Bosmeny back to YC, this time as a General Partner.",
-    "datePublished": "2025-04-01",
-    "source": "Y Combinator Blog",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:51.832Z",
-    "access": "free",
-    "summary": "This case study highlights Tyler Bosmeny's journey from YC founder to General Partner, showcasing how an unconventional product idea can achieve massive success through strong sales execution and customer focus. When Tyler applied to YC in 2012 with \"an API for schools,\" the concept seemed unusual and niche. However, he identified a real need in the educational technology space where schools struggled with software integration and data management.\n\nTyler's approach centered on exceptional sales execution and early customer validation. Rather than waiting to perfect the product, he focused intensively on customer acquisition and relationship building. By Demo Day, he had already secured 1,000 schools as customers, demonstrating strong product-market fit and execution capability. His sales methodology became so effective that his \"How to Sell\" class remains one of YC's most-watched educational videos.\n\nThe results were spectacular: Clever grew to serve over half of all K-12 students in the USA and was ultimately sold for $500 million after 10 years of growth. The company became an educational infrastructure powerhouse that parents and students use daily.\n\nKey takeaways for product managers include the importance of not dismissing unusual or niche market opportunities, prioritizing early customer acquisition over product perfection, and developing strong sales capabilities as a core competency. Tyler's success demonstrates that exceptional execution in sales and customer relationships can transform an unconventional idea into a market-defining business."
-  },
-  {
-    "id": "cs-1770369586131-rlbzhlk",
-    "slug": "-community-wisdom-how-you-feel-about-your-job-right-now-what-to-do-while-waiting",
-    "title": "🧠 Community Wisdom: How you feel about your job right now, what to do while waiting for AI responses, making your product roadmap public, chasing big exits vs. sustainable bootstrapping, and more",
-    "url": "https://www.lennysnewsletter.com/p/community-wisdom-lennys-poll-driving",
-    "category": "product-launch",
-    "tags": [
-      "how"
-    ],
-    "description": "Community Wisdom 171",
-    "datePublished": "2026-01-31",
-    "source": "Lenny's Newsletter",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:46.132Z",
-    "access": "free"
-  },
-  {
-    "id": "cs-1770369586134-shas0dk",
-    "slug": "product-pass-drop-canva-elevenlabs-manus-factory-amp-railway-framernow-free-with",
-    "title": "Product Pass drop: Canva, ElevenLabs, Manus, Factory, Amp, Railway, Framer—now free with your paid subscription",
-    "url": "https://www.lennysnewsletter.com/p/product-pass-drop-canva-elevenlabs-ef2",
-    "category": "product-launch",
-    "tags": [
-      "how"
-    ],
-    "description": "23 premium tools, over $25,000 in value. The most epic bundle in history just keeps getting better.",
-    "datePublished": "2026-01-27",
-    "source": "Lenny's Newsletter",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:46.134Z",
-    "access": "free"
-  },
-  {
-    "id": "cs-1770369586136-gzb2c8u",
-    "slug": "chatgpt-apps-are-about-to-be-the-next-big-distribution-channel-heres-how-to-buil",
-    "title": "ChatGPT apps are about to be the next big distribution channel: Here’s how to build one",
-    "url": "https://www.lennysnewsletter.com/p/chatgpt-apps-are-about-to-be-the-172",
-    "category": "product-launch",
-    "tags": [
-      "how"
-    ],
-    "description": "A step-by-step guide to jumping in and building your first ChatGPT app",
-    "datePublished": "2026-01-20",
-    "source": "Lenny's Newsletter",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:46.136Z",
-    "access": "free"
-  },
-  {
     "id": "cs-1770369587234-kn5gpfk",
     "slug": "every-time-you-ask-the-user-to-click-you-lose-half",
     "title": "Every time you ask the user to click you lose half",
     "url": "https://andrewchen.com/every-time-you-ask-the-user-click-you-lose-half/",
-    "category": "growth-acquisition",
+    "category": "onboarding-activation",
     "tags": [
       "growth"
     ],
-    "description": "Every time you ask the user click you lose half of them. (And this why tutorials, splash screens, and lengthy signup flows are a bad idea) If you’ve been building apps for a long time and have seen the results of a lot of A/B tests, you quickly realize that people are a flighty bunch. [&#8230;]",
+    "description": "Every time you ask the user click you lose half of them. (And this why tutorials, splash screens, and lengthy signup flows are a bad idea) If you’ve been building apps for a long time and have seen the results of a lot of A/B tests, you quickly realize that people are a flighty bunch. […]",
     "datePublished": "2024-02-05",
     "source": "Andrew Chen",
     "format": "article",
@@ -4274,7 +3255,7 @@
     "tags": [
       "growth"
     ],
-    "description": "Above: Many small business figured out the hard way why coupon sites generate worse users Incentive programs often don&#8217;t perform The people you attract with referral programs, free trials, coupons, and gamification — folks who are “incentivized” as a broad umbrella category — are usually MUCH ",
+    "description": "Above: Many small business figured out the hard way why coupon sites generate worse users Incentive programs often don’t perform The people you attract with referral programs, free trials, coupons, and gamification — folks who are “incentivized” as a broad umbrella category — are usually MUCH",
     "datePublished": "2024-01-31",
     "source": "Andrew Chen",
     "format": "article",
@@ -4284,63 +3265,11 @@
     "summary": "This case study examines why incentivized user acquisition channels—including referral programs, free trials, coupons, and gamification—often generate lower-quality users compared to organic acquisition. Andrew Chen, drawing from his experience running Uber's $300M+ annual referral program, reveals that incentivized users typically demonstrate significantly worse lifetime value (LTV), conversion rates, and engagement levels than organic users.\n\nThe core challenge stems from negative selection, where incentives attract marginal users who wouldn't have naturally adopted the product. These discount-seeking users behave differently from the core target market and often engage primarily with the incentive mechanics rather than the underlying product value. Additional problems include increased fraud, cannibalization of users who would have converted organically anyway, and the mathematical reality that lower-quality users can make acquisition programs unprofitable even when they appear successful on surface metrics.\n\nChen's experience at Uber validated these concerns—rider referral users performed worse than even paid advertising users, resulting in millions of dollars in wasted spend. However, the driver referral program succeeded because the incentives aligned with drivers' natural motivation for earning money, demonstrating that selection effects vary by user segment.\n\nKey takeaways for product managers: First, adding gamification or incentives to products lacking inherent engagement often attracts users who respond to mechanics rather than core value, potentially worsening overall metrics. Second, incentivized channels tend to perform worse over time as they exhaust higher-quality user segments. Finally, understanding what type of user your incentives select for is crucial—alignment between incentive motivation and product value determines program success."
   },
   {
-    "id": "cs-1770369587238-r6oz99n",
-    "slug": "the-next-next-job-a-framework-for-making-big-career-decisions",
-    "title": "The Next Next Job, a framework for making big career decisions",
-    "url": "https://andrewchen.com/the-next-next-job/",
-    "category": "growth-acquisition",
-    "tags": [
-      "growth"
-    ],
-    "description": "A simple question The last few years have been crazy, and no wonder there&#8217;s a ton of folks thinking about making job changes right now. I know this since I&#8217;ve been getting the calls. Often the conversations open with a laundry list of different companies, roles, and compensation packages",
-    "datePublished": "2023-08-14",
-    "source": "Andrew Chen",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:47.238Z",
-    "access": "free",
-    "summary": "This case study addresses the challenge of making strategic career decisions when faced with multiple job opportunities that are difficult to compare directly. Rather than getting overwhelmed by different compensation packages, company cultures, and role specifics, Andrew Chen presents the \"Next Next Job\" framework - a systematic approach to evaluate career moves based on long-term objectives.\n\nThe framework centers on one key question: \"What do you want to be your next next job, and why can't you get it right now?\" The approach involves three steps: First, identify 2-3 potential future roles with rough probability weightings (e.g., 50% startup investor, 30% founder, 10% C-level exec). Second, research these roles by interviewing people in those positions to understand required skills, experiences, and career paths. Third, identify specific gaps in skills, network, experiences, mentors, or ideas that prevent you from reaching that next next job today. The framework also emphasizes developing a \"superpower\" - a unique strength that can overcome other gaps.\n\nFor product managers, this framework provides a structured way to evaluate opportunities based on strategic career progression rather than immediate benefits. Key takeaways include: taking time to build multiple options rather than accepting the first offer, focusing on roles that fill identified gaps toward your ultimate goal, and developing unique strengths that differentiate you in your target field. The approach encourages looking beyond immediate gratification to make decisions that compound over multiple career moves."
-  },
-  {
-    "id": "cs-1770369587645-5uubghm",
-    "slug": "new-podcast-on-ai-growth-and-product-strategy",
-    "title": "New Podcast on AI Growth and Product Strategy",
-    "url": "https://www.caseyaccidental.com/p/new-podcast-on-ai-growth-and-product",
-    "category": "growth-acquisition",
-    "tags": [
-      "growth"
-    ],
-    "description": "I promise I&#8217;m not going on podcasts all the time, but in this podcast I talk a lot about what people are doing to grow in the age of AI and what I think appropriate AI product and growth strategies look like moving forward.",
-    "datePublished": "2026-02-02",
-    "source": "Casey Winters",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:47.645Z",
-    "access": "free"
-  },
-  {
-    "id": "cs-1770369587645-8eoj7ba",
-    "slug": "talking-my-founder-journey-so-far-and-scaling-expertise-on-the-supra-podcast",
-    "title": "Talking My Founder Journey So Far and Scaling Expertise on the Supra Podcast",
-    "url": "https://www.caseyaccidental.com/p/talking-my-founder-journey-so-far",
-    "category": "growth-acquisition",
-    "tags": [
-      "growth"
-    ],
-    "description": "I broke a bit of a podcast silence to talk bout my founding journey so far and how we&#8217;re trying to help people scale their expertise at SuperMe on the Supra podcast.",
-    "datePublished": "2026-01-27",
-    "source": "Casey Winters",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:47.645Z",
-    "access": "free"
-  },
-  {
     "id": "cs-1770369587647-5282wrp",
     "slug": "building-an-ai-native-company-onboard-everyone-like-an-engineer",
     "title": "Building an AI-Native Company: Onboard Everyone Like an Engineer",
     "url": "https://www.caseyaccidental.com/p/building-an-ai-native-company-onboard",
-    "category": "growth-acquisition",
+    "category": "ai-ml-product",
     "tags": [
       "growth"
     ],
@@ -4358,11 +3287,11 @@
     "slug": "now-youre-thinking-with-portals",
     "title": "Now You're Thinking With Portals",
     "url": "https://www.caseyaccidental.com/p/now-youre-thinking-with-portals",
-    "category": "growth-acquisition",
+    "category": "ai-ml-product",
     "tags": [
       "growth"
     ],
-    "description": "A wave of AI manifestos from tech CEOs has triggered everything from backlash to confusion, but beneath the noise is a real strategic signal: most teams still aren&#8217;t thinking AI-natively.",
+    "description": "A wave of AI manifestos from tech CEOs has triggered everything from backlash to confusion, but beneath the noise is a real strategic signal: most teams still aren’t thinking AI-natively.",
     "datePublished": "2025-05-19",
     "source": "Casey Winters",
     "format": "article",
@@ -4370,23 +3299,6 @@
     "createdAt": "2026-02-06T09:19:47.647Z",
     "access": "free",
     "summary": "This case study addresses the challenge of how product teams and companies should approach AI integration beyond superficial improvements. Casey Winters argues that most teams are still using AI tools to make incremental improvements to existing workflows rather than leveraging them to accomplish previously impossible tasks - what he calls \"thinking with portals\" (referencing the video game Portal).\n\nWinters introduces a framework of three tiers for AI adoption: \"the old way\" (manual processes), \"the half measure\" (AI-assisted existing workflows), and \"the one shot\" (AI-native solutions that fundamentally change how work gets done). He illustrates this with data retrieval: from writing SQL queries manually, to using ChatGPT to help write SQL, to having AI tools like Cursor automatically generate Python scripts. He warns entrepreneurs against building products that are merely \"half measures\" without a path to becoming \"one shot\" solutions, calling these \"escalators to nowhere.\"\n\nKey takeaways for product managers include: prioritize building AI-native experiences that enable previously impossible outcomes rather than just optimizing existing processes; avoid investing heavily in \"half measure\" solutions that don't sequence toward owned \"one shot\" capabilities; and recognize that AI adoption is existential - companies must successfully become AI-first or risk being displaced by competitors who do. The framework helps PMs evaluate whether their AI features represent genuine step-changes or just incremental improvements that competitors can easily replicate."
-  },
-  {
-    "id": "cs-1770369587647-g2ygixd",
-    "slug": "dont-miss-out-on-my-product-and-growth-programs-free-event",
-    "title": "Don’t Miss Out on My Product and Growth Programs + Free Event",
-    "url": "https://www.caseyaccidental.com/p/dont-miss-out-on-my-product-and-growth",
-    "category": "growth-acquisition",
-    "tags": [
-      "growth"
-    ],
-    "description": "Save your seat before time runs out.",
-    "datePublished": "2025-04-02",
-    "source": "Casey Winters",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:47.647Z",
-    "access": "free"
   },
   {
     "id": "cs-1770369587648-ntp2p72",
@@ -4407,33 +3319,15 @@
     "summary": "Growth teams face a common challenge when expanding into new segments or marketing channels: initial acquisition metrics may improve (more sign-ups or purchases), but other critical metrics like activation rates and profitability often decline. This creates a perception that new channels bring in \"low-quality users,\" when the real issue is that the product experience hasn't been optimized for these different user types.\n\nThe recommended approach involves growth teams advocating for comprehensive validation and development of new opportunities rather than abandoning them due to poor initial metrics. This requires coordinating across teams to build channel-specific onboarding flows, develop additional features to strengthen product-market fit for new segments, and recalibrate metrics like Lifetime Value. Companies must be willing to invest in structural adjustments beyond just acquisition tactics.\n\nCasey Winters illustrates this with Pinterest's experience expanding from Facebook to Google traffic. Initially, Google users weren't converting because there was no sign-up prompt for them. After building a custom sign-up flow, conversion rates improved 50%. However, these users still weren't activating well, so Pinterest created a different onboarding experience that accounted for Google users not having existing friends on the platform and leveraged their search intent, significantly improving activation rates.\n\nThe key takeaway for product managers is that new growth opportunities often require systematic product changes across the user journey, not just acquisition tweaks. Success depends on persistence, cross-team coordination, and clearly communicating the long-term value potential despite initially disappointing metrics."
   },
   {
-    "id": "cs-1770369587648-rzm6ia0",
-    "slug": "the-strategy-vs-product-mindset",
-    "title": "The Strategy vs. Product Mindset",
-    "url": "https://www.caseyaccidental.com/p/the-strategy-vs-product-mindset",
-    "category": "growth-acquisition",
-    "tags": [
-      "loops"
-    ],
-    "description": "More selfcasts coming your way.",
-    "datePublished": "2024-10-18",
-    "source": "Casey Winters",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:47.648Z",
-    "access": "free",
-    "summary": "This case study examines the fundamental tension between strategy-oriented and product-oriented mindsets within software organizations. Casey Winters identifies a key challenge: strategists often pursue bold, high-stakes decisions without considering the iterative cycles that are essential to software development success. Unlike industries such as film-making or hardware production, software thrives on continuous feedback loops and adaptive learning rather than rigid, top-down planning.\n\nWinters advocates for embedding strategic thinking into every role rather than treating strategy as a separate function. The product-oriented approach emphasizes creating documentation that outlines learning objectives and uses if-then statements or decision trees to guide future decisions. This methodology allows teams to adapt based on real-world feedback rather than relying solely on predictions. Product-oriented individuals live with the direct consequences of their choices, fostering humility and a focus on continuous improvement.\n\nThe key insight for product managers is that strategy should be a component of every job, not a standalone discipline. Teams perform better when everyone is embedded in the daily outcomes of their work and can adapt based on learnings. This approach contrasts sharply with traditional strategy roles where individuals can distance themselves from execution consequences. Product managers should prioritize iterative planning, build robust feedback loops into their processes, and maintain a learning-oriented mindset that values adaptation over prediction."
-  },
-  {
     "id": "cs-1770369588464-hwjqm0w",
     "slug": "product-coaching-and-ai",
     "title": "Product Coaching and AI",
     "url": "https://www.svpg.com/product-coaching-and-ai/",
-    "category": "product-launch",
+    "category": "ai-ml-product",
     "tags": [
       "product"
     ],
-    "description": "This article represents a significant change to what we have been advocating for the past two decades.&#160; But hopefully you will agree it is necessary, and that it also represents a substantial step forward. We have been gradually but consistently raising the alarm about the need for product owne",
+    "description": "This article represents a significant change to what we have been advocating for the past two decades. But hopefully you will agree it is necessary, and that it also represents a substantial step forward. We have been gradually but consistently raising the alarm about the need for product owne",
     "datePublished": "2026-02-04",
     "source": "SVPG (Marty Cagan)",
     "format": "article",
@@ -4451,7 +3345,7 @@
     "tags": [
       "product"
     ],
-    "description": "Note: This is part of the product creator series of articles, based on the overview article, The Era of the Product Creator.&#160; This series is intended for anyone that wants to create a successful product, whether or not the person has had professional training or experience in product management",
+    "description": "Note: This is part of the product creator series of articles, based on the overview article, The Era of the Product Creator. This series is intended for anyone that wants to create a successful product, whether or not the person has had professional training or experience in product management",
     "datePublished": "2025-11-07",
     "source": "SVPG (Marty Cagan)",
     "format": "article",
@@ -4465,11 +3359,11 @@
     "slug": "forward-deployed-engineers",
     "title": "Forward Deployed Engineers",
     "url": "https://www.svpg.com/forward-deployed-engineers/",
-    "category": "product-launch",
+    "category": "b2b-product",
     "tags": [
       "product"
     ],
-    "description": "Note: This is part of the product creator series of articles, based on the overview article, The Era of the Product Creator.&#160; This series is intended for anyone that wants to create a successful product, whether or not the person has had professional training or experience in product management",
+    "description": "Note: This is part of the product creator series of articles, based on the overview article, The Era of the Product Creator. This series is intended for anyone that wants to create a successful product, whether or not the person has had professional training or experience in product management",
     "datePublished": "2025-09-17",
     "source": "SVPG (Marty Cagan)",
     "format": "article",
@@ -4487,7 +3381,7 @@
     "tags": [
       "product"
     ],
-    "description": "Note: This is part of the product creator series of articles, based on the overview article, The Era of the Product Creator.&#160; This series is intended for anyone that wants to create a successful product, whether or not the person has had professional training or experience in product management",
+    "description": "Note: This is part of the product creator series of articles, based on the overview article, The Era of the Product Creator. This series is intended for anyone that wants to create a successful product, whether or not the person has had professional training or experience in product management",
     "datePublished": "2025-09-12",
     "source": "SVPG (Marty Cagan)",
     "format": "article",
@@ -4505,7 +3399,7 @@
     "tags": [
       "product"
     ],
-    "description": "Just recently SVPG Partner Christian Idiodi hosted Shreyas Doshi on his Product Therapy podcast, where they discussed the role of product leadership.   If you haven’t yet listened to this interview, I would strongly encourage it, as I loved hearing Shreyas’ thoughts on this critically important topi",
+    "description": "Just recently SVPG Partner Christian Idiodi hosted Shreyas Doshi on his Product Therapy podcast, where they discussed the role of product leadership. If you haven’t yet listened to this interview, I would strongly encourage it, as I loved hearing Shreyas’ thoughts on this critically important topi",
     "datePublished": "2025-08-27",
     "source": "SVPG (Marty Cagan)",
     "format": "article",
@@ -4519,11 +3413,11 @@
     "slug": "build-vs-buy-in-the-age-of-ai",
     "title": "Build vs Buy in the Age of AI",
     "url": "https://www.svpg.com/article-build-vs-buy-in-the-age-of-ai/",
-    "category": "product-launch",
+    "category": "ai-ml-product",
     "tags": [
       "product"
     ],
-    "description": "One topic that has been around since the beginning of the tech industry, is whether we should build or buy in order to solve some problem? This question applies to traditional IT, as well as to every product team. There are often one or more buy alternatives, but each comes with an associated cost, ",
+    "description": "One topic that has been around since the beginning of the tech industry, is whether we should build or buy in order to solve some problem? This question applies to traditional IT, as well as to every product team. There are often one or more buy alternatives, but each comes with an associated cost,",
     "datePublished": "2025-08-19",
     "source": "SVPG (Marty Cagan)",
     "format": "article",
@@ -4533,29 +3427,11 @@
     "summary": "This SVPG article examines how AI-powered development tools are reshaping the traditional build vs. buy decision framework that product teams have long navigated. Historically, companies would build solutions within their core competency and buy everything else, but the emergence of user-programming tools—from early spreadsheets to modern AI-powered platforms like Lovable and Bolt—now enables non-technical users to create applications using natural language as the programming interface.\n\nMarty Cagan argues that despite predictions that AI tools will eliminate the need for SaaS solutions, enterprise software vendors aren't likely to disappear. The critical insight is that business applications contain thousands of complex business rules and millions of lines of business logic covering compliance, security, legal, and financial constraints. Most non-technical users lack awareness of these intricate requirements, which represent the domain expertise that product managers typically acquire to define viable solutions.\n\nThe proposed future model suggests a \"yes to both\" approach where companies will continue purchasing complex component services while also building custom solutions on top of them. The Model Context Protocol (MCP) enables this by creating a standard way for both humans and AI agents to interact with business services. This hybrid approach allows organizations to leverage the robustness of established SaaS platforms while gaining the flexibility of custom AI-generated solutions.\n\n**Key takeaway for PMs**: As AI democratizes development capabilities, product managers' value increasingly lies in understanding complex business rules and requirements rather than just coordinating technical implementation. The ability to bridge business logic with technical solutions becomes even more critical in an AI-enabled environment."
   },
   {
-    "id": "cs-1770369588464-h84vi4d",
-    "slug": "agency-vs-ambition",
-    "title": "Agency vs Ambition",
-    "url": "https://www.svpg.com/agency-vs-ambition/",
-    "category": "product-launch",
-    "tags": [
-      "product"
-    ],
-    "description": "I want to believe that all product people are both ambitious and have high agency. But recently I’ve come to realize that this is not always the case.&#160;&#160; It pains me to admit that, and my first instinct was that these are not people that I can help.&#160; But I’m not quite ready to give...\n",
-    "datePublished": "2025-07-02",
-    "source": "SVPG (Marty Cagan)",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:48.464Z",
-    "access": "free",
-    "summary": "**Summary:**\n\nMarty Cagan addresses a fundamental challenge in product management: the distinction between agency (taking initiative to drive impact) and ambition (the desire to excel and improve). He observes that some product professionals lack one or both of these critical traits, which undermines their effectiveness even when they possess the necessary skills.\n\nThe core problem Cagan identifies is a defensive mindset among some PMs who resist learning from top-performing product companies. They argue that since even the best companies have imperfect teams, there's little value in studying their practices. This reasoning stems from a lack of ambition - an unwillingness to continuously improve and grow professionally.\n\nCagan emphasizes that while no company is perfect, the key question is whether a company's predominant model generates necessary outcomes. Even at the strongest product companies, not every team operates as an empowered product team, but this doesn't diminish the value of learning from their successes. He draws parallels to other fields where professionals study the best performers despite their imperfections, citing Roger Federer who won 80% of matches while winning only 54% of individual points.\n\n**Key Takeaways:** Product managers should cultivate both ambition and agency as foundational traits. Continuous learning from industry leaders remains valuable despite imperfections. Success comes from following first principles rather than seeking perfect models, and the most successful professionals are often the least satisfied with the status quo, constantly pushing for improvement."
-  },
-  {
     "id": "cs-1770369588464-l7lvt7a",
     "slug": "disruption-and-denial",
     "title": "Disruption and Denial",
     "url": "https://www.svpg.com/disruption-and-denial/",
-    "category": "product-launch",
+    "category": "pivots",
     "tags": [
       "product"
     ],
@@ -4573,7 +3449,7 @@
     "slug": "creating-intelligent-products",
     "title": "Creating Intelligent Products",
     "url": "https://www.svpg.com/creating-intelligent-products/",
-    "category": "product-launch",
+    "category": "ai-ml-product",
     "tags": [
       "product"
     ],
@@ -4595,7 +3471,7 @@
     "tags": [
       "product"
     ],
-    "description": "I have been emphasizing that the heart of the product manager job is product creation.&#160;&#160; The job is not about being a facilitator or cheerleader, it’s not about being a project manager, and it’s definitely not about being a backlog administrator. Rather, the necessary role of a product man",
+    "description": "I have been emphasizing that the heart of the product manager job is product creation. The job is not about being a facilitator or cheerleader, it’s not about being a project manager, and it’s definitely not about being a backlog administrator. Rather, the necessary role of a product man",
     "datePublished": "2025-05-27",
     "source": "SVPG (Marty Cagan)",
     "format": "article",
@@ -4605,72 +3481,348 @@
     "summary": "This article addresses a fundamental shift in product management roles, distinguishing between \"product creators\" and traditional product managers who function more as facilitators or project managers. The core challenge is that many product managers are not actually engaged in product creation - the essential work of solving customer problems through discovery, value creation, and viability assessment.\n\nCagan argues that generative AI tools and growing understanding of \"product sense\" are democratizing product creation capabilities, enabling designers, engineers, founders, and business stakeholders to take on true product creation roles. This represents a departure from the past where such cross-functional product leadership was the exception rather than the rule. The new tools are empowering a broader range of people to tackle core product risks: value, usability, feasibility, and viability.\n\nThe predicted outcome is a clear market bifurcation: high-agency product managers who understand their responsibility for value and viability will see rapidly increasing salaries and opportunities, while traditional \"non-creator\" product managers risk being left behind as AI makes their administrative functions obsolete. Cagan expects this shift to drive an unprecedented wave of innovation.\n\n**Key takeaways for product managers:** Focus on becoming a true product creator rather than a facilitator; take direct responsibility for value and viability outcomes; develop product sense and embrace AI-powered tools; work closely with designers and engineers on daily problem-solving rather than managing backlogs or coordinating meetings."
   },
   {
-    "id": "cs-1770369588464-kuvyw93",
-    "slug": "inspired-in-the-generative-ai-era",
-    "title": "INSPIRED in the Generative AI Era",
-    "url": "https://www.svpg.com/inspired-in-the-generative-ai-era/",
-    "category": "product-launch",
-    "tags": [
-      "product"
-    ],
-    "description": "Marty’s Note:&#160; The book INSPIRED is available in hardcover, digital, and audio versions, but until now, the audio version was only available in an exclusive arrangement with Amazon, on audible.com.&#160; The audio versions of our other books have been available from all major audio book provide",
-    "datePublished": "2025-05-05",
-    "source": "SVPG (Marty Cagan)",
+    "id": "cs-1797972085976-npheuog",
+    "slug": "how-linkedin-increased-notification-opt-in-rates-by-500",
+    "title": "How Linkedin Increased Notification Opt-in Rates by 500%",
+    "url": "https://growth.design/case-studies/linkedin-retention-triggers",
+    "category": "retention-engagement",
+    "tags": [],
+    "description": "This user retention case study shows the problem with most notifications and how Linkedin reframed their prompts to reengage 5x more users.",
+    "datePublished": "2022-05-25",
+    "source": "Growth.Design",
     "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:48.464Z",
-    "access": "free",
-    "summary": "This case study addresses how the foundational principles of product management remain relevant while adapting to major shifts in the technology landscape, specifically the rise of generative AI and remote work post-pandemic. The key challenge is helping product teams navigate these changes while maintaining effective product discovery and delivery practices.\n\nThe approach focuses on maintaining core product management principles while acknowledging two critical adaptations. For remote work, the strategy recognizes that while many roles can work effectively remotely, product discovery and innovation still benefit from co-located collaboration, particularly for product managers, designers, and engineering leads. Teams must work harder to overcome collaboration challenges when distributed. For generative AI, the approach is two-dimensional: first, leveraging AI as an enabling technology to better solve customer problems, and second, using AI-powered tools to improve product team productivity and reduce the time and cost of testing ideas and delivering products.\n\nThe outcomes demonstrate the enduring value of focusing on principles over processes - the original INSPIRED book has sold over 500,000 copies globally and spawned an entire series addressing different aspects of product management at scale.\n\nKey takeaways for product managers include: prioritize principle-based thinking over framework adherence, recognize that AI-powered products carry substantial risks requiring heightened PM skills, embrace AI tools to accelerate discovery and delivery cycles, and understand that remote collaboration requires extra effort for innovation work while accessing global talent pools provides significant benefits."
-  },
-  {
-    "id": "cs-1770369588894-9ujm0mq",
-    "slug": "raising-a-special-little-ai",
-    "title": "Raising a Special Little AI",
-    "url": "https://www.notboring.co/p/raising-a-special-little-ai",
-    "category": "platform-strategy",
-    "tags": [
-      "company"
-    ],
-    "description": "The actual lesson from Clawdbot/Moltbook",
-    "datePublished": "2026-02-03",
-    "source": "Not Boring",
-    "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:48.894Z",
+    "company": "LinkedIn",
+    "createdAt": "2026-12-22T20:41:25.000Z",
     "access": "free"
   },
   {
-    "id": "cs-1770369589072-lf7qkye",
-    "slug": "what-to-watch-in-2026",
-    "title": "What to Watch in 2026",
-    "url": "https://www.generalist.com/p/what-to-watch-in-2026",
-    "category": "platform-strategy",
-    "tags": [
-      "company"
-    ],
-    "description": "The companies, markets, tokens, and trends that will define the year.",
-    "datePublished": "2026-01-09",
-    "source": "The Generalist",
+    "id": "cs-1797972085977-jo7knxg",
+    "slug": "how-blinkist-increased-trial-conversions-by-23-ethically",
+    "title": "How Blinkist Increased Trial Conversions by 23% (Ethically)",
+    "url": "https://growth.design/case-studies/trial-paywall-challenge",
+    "category": "pricing-monetization",
+    "tags": [],
+    "description": "This step-by-step case study shows you how to design a high-converting paywall (freemium or trial) without relying on unethical dark patterns or shady tactics.",
+    "datePublished": "2021-12-15",
+    "source": "Growth.Design",
     "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:49.072Z",
+    "company": "Blinkist",
+    "createdAt": "2026-12-22T20:41:25.000Z",
     "access": "free"
   },
   {
-    "id": "cs-1770369589075-m31ktnn",
-    "slug": "observations-on-people-the-world-and-everything-else",
-    "title": "Observations on People, the World, and Everything Else",
-    "url": "https://www.generalist.com/p/observations-on-people-the-world",
-    "category": "platform-strategy",
-    "tags": [
-      "company"
-    ],
-    "description": "A collection of things that are true to me.",
-    "datePublished": "2025-10-30",
-    "source": "The Generalist",
+    "id": "cs-1797972085978-ngw4wa0",
+    "slug": "youtubes-attempt-to-solve-the-paradox-of-choice",
+    "title": "YouTube’s Attempt To Solve The Paradox of Choice",
+    "url": "https://growth.design/case-studies/youtube-user-retention",
+    "category": "retention-engagement",
+    "tags": [],
+    "description": "This case study digs into the psychology behind YouTube's recent attempt to solve its user retention challenges (and monetization!). It'll show you why knowing which psychology principles to apply and when is key.",
+    "datePublished": "2021-11-06",
+    "source": "Growth.Design",
     "format": "article",
-    "company": "Various",
-    "createdAt": "2026-02-06T09:19:49.075Z",
+    "company": "YouTube",
+    "createdAt": "2026-12-22T20:41:25.000Z",
+    "access": "free"
+  },
+  {
+    "id": "cs-1797972085979-goddx2s",
+    "slug": "trello-user-onboarding-7-tactics-to-inspire-you",
+    "title": "Trello User Onboarding: 7 Tactics To Inspire You",
+    "url": "https://growth.design/case-studies/trello-user-onboarding",
+    "category": "onboarding-activation",
+    "tags": [],
+    "description": "Discover Trello's 7 user onboarding tactics (and the psychology behind them), as well as behind-the-scenes stats and facts to help your product.",
+    "datePublished": "2019-07-17",
+    "source": "Growth.Design",
+    "format": "article",
+    "company": "Trello",
+    "createdAt": "2026-12-22T20:41:25.000Z",
+    "access": "free"
+  },
+  {
+    "id": "cs-1797972085980-tjrdn8w",
+    "slug": "how-to-properly-apply-jobs-to-be-done-to-user-onboarding",
+    "title": "How To Properly Apply Jobs-To-Be-Done To User Onboarding",
+    "url": "https://growth.design/case-studies/headspace-user-onboarding",
+    "category": "onboarding-activation",
+    "tags": [],
+    "description": "Jobs-to-be-done are often misused (or not at all!) This case study shows you the critical impact it can have on headspace user onboarding.",
+    "datePublished": "2020-08-02",
+    "source": "Growth.Design",
+    "format": "article",
+    "company": "Headspace",
+    "createdAt": "2026-12-22T20:41:25.000Z",
+    "access": "free"
+  },
+  {
+    "id": "cs-1797972085981-zk9ekv2",
+    "slug": "letterboxd-how-to-nail-product-market-fit-with-clear-jobstobedone",
+    "title": "Letterboxd: How to nail product market fit with clear Jobs‑To‑Be‑Done",
+    "url": "https://growth.design/case-studies/letterboxd-jobs-to-be-done",
+    "category": "user-research",
+    "tags": [],
+    "description": "Learn how Letterboxd could significantly improve their app onboarding and retention by focusing on their customers' jobs-to-be-done.",
+    "datePublished": "2024-01-21",
+    "source": "Growth.Design",
+    "format": "article",
+    "company": "Letterboxd",
+    "createdAt": "2026-12-22T20:41:25.000Z",
+    "access": "free"
+  },
+  {
+    "id": "cs-1797972085982-7tq66ce",
+    "slug": "strava-when-good-ux-intentions-fail-without-psychology",
+    "title": "Strava: When good UX intentions fail without psychology",
+    "url": "https://growth.design/case-studies/strava-premium-preview",
+    "category": "pricing-monetization",
+    "tags": [],
+    "description": "Discover how psychology significantly impacts user experience, as shown by this Strava example, even when you have good intentions for your customers.",
+    "datePublished": "2025-09-09",
+    "source": "Growth.Design",
+    "format": "article",
+    "company": "Strava",
+    "createdAt": "2026-12-22T20:41:25.000Z",
+    "access": "free"
+  },
+  {
+    "id": "cs-1797972085983-pssyply",
+    "slug": "audible-build-seamless-purchase-experiences",
+    "title": "Audible: Build seamless purchase experiences",
+    "url": "https://growth.design/case-studies/audible-purchase-ux",
+    "category": "payments-commerce",
+    "tags": [],
+    "description": "Learn how to build a seamless purchase experience to get customers on the right track right after they give you their hard-earned money.",
+    "datePublished": "2025-01-20",
+    "source": "Growth.Design",
+    "format": "article",
+    "company": "Audible",
+    "createdAt": "2026-12-22T20:41:25.000Z",
+    "access": "free"
+  },
+  {
+    "id": "cs-1797972085984-qv97t08",
+    "slug": "how-to-craft-onboarding-surveys-users-love-5-dos-and-donts",
+    "title": "How to Craft Onboarding Surveys Users Love: 5 Do’s and Don’ts",
+    "url": "https://growth.design/case-studies/grammarly-onboarding-survey",
+    "category": "onboarding-activation",
+    "tags": [],
+    "description": "Learn 5 do's and don'ts of user onboarding surveys by looking at how Grammarly onboards their new customers.",
+    "datePublished": "2024-08-14",
+    "source": "Growth.Design",
+    "format": "article",
+    "company": "Grammarly",
+    "createdAt": "2026-12-22T20:41:25.000Z",
+    "access": "free"
+  },
+  {
+    "id": "cs-1797972085985-842kjbd",
+    "slug": "adobe-the-psychology-of-user-offboarding",
+    "title": "Adobe: The Psychology of User Offboarding",
+    "url": "https://growth.design/case-studies/adobe-cancel-subscription",
+    "category": "retention-engagement",
+    "tags": [],
+    "description": "Discover the user offboarding tactics used by Adobe and how to design a great subscription cancellation flows without relying on unethical dark patterns.",
+    "datePublished": "2021-08-23",
+    "source": "Growth.Design",
+    "format": "article",
+    "company": "Adobe",
+    "createdAt": "2026-12-22T20:41:25.000Z",
+    "access": "free"
+  },
+  {
+    "id": "cs-1797972085986-5z8rbp1",
+    "slug": "the-psychology-of-clubhouses-user-retention-and-churn",
+    "title": "The Psychology of Clubhouse’s User Retention (...and churn)",
+    "url": "https://growth.design/case-studies/clubhouse-user-retention",
+    "category": "retention-engagement",
+    "tags": [],
+    "description": "Clubhouse's growth has skyrocketed... but can it keep its users? This case study digs into the psychology behind its user retention challenge.",
+    "datePublished": "2021-05-04",
+    "source": "Growth.Design",
+    "format": "article",
+    "company": "Clubhouse",
+    "createdAt": "2026-12-22T20:41:25.000Z",
+    "access": "free"
+  },
+  {
+    "id": "cs-1797972085987-n3vz8yl",
+    "slug": "how-hopper-perfectly-nails-permission-requests-ux",
+    "title": "How Hopper Perfectly Nails Permission Requests UX",
+    "url": "https://growth.design/case-studies/hopper-permission-requests-ux",
+    "category": "mobile-product",
+    "tags": [],
+    "description": "Learn the best ways to ask your users for permission requests during their onboarding, so that users gladly accept them. Timing and Context is everything!",
+    "datePublished": "2019-08-28",
+    "source": "Growth.Design",
+    "format": "article",
+    "company": "Hopper",
+    "createdAt": "2026-12-22T20:41:25.000Z",
+    "access": "free"
+  },
+  {
+    "id": "cs-1797972085988-fjb0hlp",
+    "slug": "typeform-how-to-offboard-users-the-right-way",
+    "title": "Typeform: How to offboard users the right way",
+    "url": "https://growth.design/case-studies/typeform-offboarding",
+    "category": "retention-engagement",
+    "tags": [],
+    "description": "This offboarding case study shows how Typeform's cancellation experience could be improved. You'll also learn a key retention strategy that can reduce churn.",
+    "datePublished": "2022-08-30",
+    "source": "Growth.Design",
+    "format": "article",
+    "company": "Typeform",
+    "createdAt": "2026-12-22T20:41:25.000Z",
+    "access": "free"
+  },
+  {
+    "id": "cs-1797972085989-r22khpg",
+    "slug": "the-psychology-of-temus-casinolike-shopping-ux",
+    "title": "The psychology of Temu’s casino‑like shopping UX",
+    "url": "https://growth.design/case-studies/temu-onboarding-psychology",
+    "category": "onboarding-activation",
+    "tags": [],
+    "description": "Learn how the new #1 App on the App Store uses psychology to promote wasteful consumerism during onboarding.",
+    "datePublished": "2023-11-20",
+    "source": "Growth.Design",
+    "format": "article",
+    "company": "Temu",
+    "createdAt": "2026-12-22T20:41:25.000Z",
+    "access": "free"
+  },
+  {
+    "id": "cs-1797972085990-9hrimah",
+    "slug": "uber-eats-how-to-ethically-use-scarcity-to-increase-sales",
+    "title": "Uber Eats: How To Ethically Use Scarcity To Increase Sales",
+    "url": "https://growth.design/case-studies/uber-eats-scarcity",
+    "category": "marketplace-dynamics",
+    "tags": [],
+    "description": "Scarcity is often associated to dark patterns. But this interactive case study will show you how to use this powerful psychological bias positively.",
+    "datePublished": "2019-12-11",
+    "source": "Growth.Design",
+    "format": "article",
+    "company": "Uber Eats",
+    "createdAt": "2026-12-22T20:41:25.000Z",
+    "access": "free"
+  },
+  {
+    "id": "cs-1797972085991-f8i6pe4",
+    "slug": "how-hinge-keeps-you-engaged-not-romantically",
+    "title": "How Hinge Keeps You Engaged (Not Romantically)",
+    "url": "https://builtformars.com/case-studies/hinge",
+    "category": "retention-engagement",
+    "tags": [],
+    "description": "Hinge built its reputation on a single promise: it's the dating app that wants you to leave. This is a breakdown of how the interface is actually engineered to make sure you don't.",
+    "datePublished": "2026-05-26",
+    "source": "Peter Ramsey",
+    "format": "article",
+    "company": "Hinge",
+    "createdAt": "2026-12-22T20:41:25.000Z",
+    "access": "free"
+  },
+  {
+    "id": "cs-1797972085992-rz44jnn",
+    "slug": "google-is-hollowing-out-waze-and-thats-a-problem-for-apple",
+    "title": "Google is Hollowing out Waze, and that's a Problem for Apple",
+    "url": "https://builtformars.com/case-studies/waze",
+    "category": "platform-strategy",
+    "tags": [],
+    "description": "The challenge for a navigation app isn't to efficiently show you the best route, it's to make you believe that you've found the best route.",
+    "datePublished": "2026-04-21",
+    "source": "Peter Ramsey",
+    "format": "article",
+    "company": "Waze",
+    "createdAt": "2026-12-22T20:41:25.000Z",
+    "access": "free"
+  },
+  {
+    "id": "cs-1797972085993-9lf5l36",
+    "slug": "monzo-nailed-the-start-of-the-savings-challenge-but-not-the-middle",
+    "title": "Monzo Nailed the Start of The Savings Challenge (But Not the Middle)",
+    "url": "https://builtformars.com/case-studies/monzo-savings-challenge",
+    "category": "retention-engagement",
+    "tags": [],
+    "description": "An analysis of Monzo’s 1p challenge, focusing on the middle slump, where progress slows and motivation quietly fades.",
+    "datePublished": "2026-01-14",
+    "source": "Peter Ramsey",
+    "format": "article",
+    "company": "Monzo",
+    "createdAt": "2026-12-22T20:41:25.000Z",
+    "access": "free"
+  },
+  {
+    "id": "cs-1797972085994-73pfney",
+    "slug": "how-to-personalise-user-experiences-and-recommendations",
+    "title": "How to Personalise User Experiences and Recommendations",
+    "url": "https://builtformars.com/case-studies/nike",
+    "category": "retention-engagement",
+    "tags": [],
+    "description": "Personalised user experiences are everywhere. The problem is that most of the time it doesn't work. This is how Nike nail it, with a few simple tricks.",
+    "datePublished": "2025-11-14",
+    "source": "Peter Ramsey",
+    "format": "article",
+    "company": "Nike",
+    "createdAt": "2026-12-22T20:41:25.000Z",
+    "access": "free"
+  },
+  {
+    "id": "cs-1797972085995-6zcq9u7",
+    "slug": "twitch-celebrates-the-wrong-thing-and-misses-the-aha-moment",
+    "title": "Twitch Celebrates the Wrong Thing (and Misses the Aha Moment)",
+    "url": "https://builtformars.com/case-studies/twitch-streaming",
+    "category": "onboarding-activation",
+    "tags": [],
+    "description": "An aha moment isn't praise. It's the moment a new user recalculates what they'll get from your product. Twitch gave me a badge instead. Here's the fix.",
+    "datePublished": "2026-08-26",
+    "source": "Peter Ramsey",
+    "format": "article",
+    "company": "Twitch",
+    "createdAt": "2026-12-22T20:41:25.000Z",
+    "access": "free"
+  },
+  {
+    "id": "cs-1797972085996-ywdhtvp",
+    "slug": "why-adding-friction-improved-built-for-mars-conversion-rate-by-25",
+    "title": "Why Adding Friction Improved Built for Mars' Conversion Rate by 25%",
+    "url": "https://builtformars.com/case-studies/bfm",
+    "category": "onboarding-activation",
+    "tags": [],
+    "description": "A behind the scenes look at how I redesigned the Built for Mars sign-up flow, and iterated from early feedback.",
+    "datePublished": "2026-06-30",
+    "source": "Peter Ramsey",
+    "format": "article",
+    "company": "Built for Mars",
+    "createdAt": "2026-12-22T20:41:25.000Z",
+    "access": "free"
+  },
+  {
+    "id": "cs-1797972085997-0yrhz9y",
+    "slug": "how-to-design-a-loyalty-scheme-that-actually-motivates-people",
+    "title": "How To Design A Loyalty Scheme That Actually Motivates People",
+    "url": "https://builtformars.com/case-studies/costa",
+    "category": "retention-engagement",
+    "tags": [],
+    "description": "From rat mazes to coffee apps: why the motivation to reach a reward increases the closer your users get to their goal.",
+    "datePublished": "2026-03-19",
+    "source": "Peter Ramsey",
+    "format": "article",
+    "company": "Costa Coffee",
+    "createdAt": "2026-12-22T20:41:25.000Z",
+    "access": "free"
+  },
+  {
+    "id": "cs-1797972085998-nw0jtcw",
+    "slug": "if-a-supermarket-scanner-needs-explaining-somethings-broken",
+    "title": "If a Supermarket Scanner Needs Explaining, Something’s Broken",
+    "url": "https://builtformars.com/case-studies/supermarkets",
+    "category": "onboarding-activation",
+    "tags": [],
+    "description": "Sometimes, the best onboarding is no onboarding, and simple products get bogged down with unnecessary explanations. This case study on Waitrose, Sainsbury's and Asda demonstrates when to just let the user try it for themselves.",
+    "datePublished": "2026-02-11",
+    "source": "Peter Ramsey",
+    "format": "article",
+    "company": "Waitrose, Sainsbury's, Asda",
+    "createdAt": "2026-12-22T20:41:25.000Z",
     "access": "free"
   }
 ]
