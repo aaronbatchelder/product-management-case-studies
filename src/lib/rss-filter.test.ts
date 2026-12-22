@@ -58,11 +58,23 @@ test("keeps reviewer edits, remembers rejections, adds only new items", () => {
   const result = mergeCandidates({
     published: [s("live")],
     seen: ["a.test/old-reject"],
-    pending: [s("live"), s("kept", "edited title")],
+    pending: [s("live"), s("removed-from-master"), s("kept", "edited title")],
     pendingSeen: ["a.test/old-reject", "a.test/kept", "a.test/deleted-in-pr"],
     found: ["live", "old-reject", "kept", "deleted-in-pr", "new", "new"].map((id) => s(id)),
   });
   assert.deepEqual(result.entries.map((e) => e.title), ["edited title", "new"]);
   assert.deepEqual(result.added.map((e) => e.title), ["new"]);
   assert.ok(result.seen.includes("a.test/deleted-in-pr"));
+});
+
+test("doesn't bring back entries a maintainer removed from master", () => {
+  const s = (id: string) => ({ url: `https://a.test/${id}`, title: id });
+  const result = mergeCandidates({
+    published: [s("kept")],
+    seen: [],
+    pending: [s("kept"), s("removed"), s("old-url"), s("candidate")],
+    pendingSeen: ["a.test/candidate"],
+    found: [],
+  });
+  assert.deepEqual(result.entries.map((e) => e.title), ["candidate"]);
 });

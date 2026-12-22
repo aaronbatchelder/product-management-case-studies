@@ -126,7 +126,7 @@ interface Entry {
 /**
  * Works out what the review PR should contain.
  *
- * `pending*` come from the PR that is already open, if any. Entries still in it
+ * `pending*` come from the PR that is already open, if any. Bot entries still in it
  * are kept as the reviewer left them. An entry the reviewer deleted is still in
  * `pendingSeen`, so it counts as rejected and is not proposed again.
  */
@@ -139,9 +139,12 @@ export function mergeCandidates<T extends Entry>(input: {
 }): { entries: T[]; seen: string[]; added: T[] } {
   const publishedUrls = new Set(input.published.map((s) => normalizeUrl(s.url)));
   const masterSeen = new Set(input.seen);
+  // Only carry over what the bot itself proposed. The rest of the PR's copy of
+  // the file is just master as it was, and may include entries since removed.
+  const proposed = new Set(input.pendingSeen);
   const carried = input.pending.filter((s) => {
     const url = normalizeUrl(s.url);
-    return !publishedUrls.has(url) && !masterSeen.has(url);
+    return proposed.has(url) && !publishedUrls.has(url) && !masterSeen.has(url);
   });
 
   const known = new Set(
