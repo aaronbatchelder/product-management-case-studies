@@ -35,9 +35,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           mkdir -p "$RUNNER_TEMP/pending"
-          open=$(gh pr list --head rss-updates --state open --json number --jq length)
+          open=$(gh pr list --head rss-review --state open --json number --jq length)
           if [ "$open" -gt 0 ]; then
-            git fetch --depth=1 origin rss-updates
+            git fetch --depth=1 origin rss-review
             for file in case-studies.json rss-seen.json; do
               git show "FETCH_HEAD:src/data/$file" > "$RUNNER_TEMP/pending/$file"
             done
@@ -57,7 +57,7 @@ jobs:
           commit-message: "Add case study candidates from RSS"
           title: "📚 New case studies to review"
           body-path: ${{ runner.temp }}/pr-body.md
-          branch: rss-updates
+          branch: rss-review
           delete-branch: true
           labels: |
             case-studies
