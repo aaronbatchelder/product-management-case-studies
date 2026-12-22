@@ -296,7 +296,7 @@ export async function GET() {
   return NextResponse.json({
     name: "productcasestudies-mcp",
     version: "1.0.0",
-    description: "Product Case Studies MCP Server - Search 250+ product management case studies",
+    description: "Product Case Studies MCP Server - Search 200+ product management case studies",
     tools: TOOLS.map((t) => t.name),
     documentation: "https://productcasestudies.com/mcp",
   });
