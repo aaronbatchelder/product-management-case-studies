@@ -10,7 +10,6 @@ interface FormData {
   category: string;
   format: Format;
   company: string;
-  submitterEmail: string;
   notes: string;
 }
 
@@ -21,7 +20,6 @@ const initialFormData: FormData = {
   category: "",
   format: "article",
   company: "",
-  submitterEmail: "",
   notes: "",
 };
 
@@ -217,25 +215,6 @@ export function SubmitForm() {
           placeholder="Slack, Airbnb, Stripe..."
           className="w-full px-3 py-2 border border-border rounded-md font-mono text-sm focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent"
         />
-      </div>
-
-      {/* Email */}
-      <div>
-        <label htmlFor="submitterEmail" className="block font-medium mb-1">
-          Your Email
-        </label>
-        <input
-          type="email"
-          id="submitterEmail"
-          name="submitterEmail"
-          value={formData.submitterEmail}
-          onChange={handleChange}
-          placeholder="you@example.com"
-          className="w-full px-3 py-2 border border-border rounded-md font-mono text-sm focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent"
-        />
-        <p className="text-xs text-muted mt-1">
-          Optional. We&apos;ll notify you if your submission is approved.
-        </p>
       </div>
 
       {/* Notes */}

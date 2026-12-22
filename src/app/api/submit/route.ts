@@ -7,7 +7,6 @@ interface SubmissionRequest {
   category: string;
   format?: string;
   company?: string;
-  submitterEmail?: string;
   notes?: string;
 }
 
@@ -36,8 +35,17 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    // If no GitHub token, fall back to logging (for local dev)
     if (!GITHUB_TOKEN) {
+      // Never report success in production for a submission that goes nowhere
+      if (process.env.NODE_ENV === "production") {
+        console.error("Submission rejected: GITHUB_TOKEN is not set");
+        return NextResponse.json(
+          {
+            error: `Submissions are unavailable right now. Please open an issue at https://github.com/${GITHUB_REPO}/issues instead.`,
+          },
+          { status: 503 }
+        );
+      }
       console.log("Submission received (no GitHub token configured):", body);
       return NextResponse.json(
         { success: true, message: "Submission received (dev mode)" },
@@ -60,9 +68,6 @@ ${body.description || "No description provided"}
 
 ### Submitter Notes
 ${body.notes || "None"}
-
-### Submitter Email
-${body.submitterEmail || "Not provided"}
 
 ---
 
