@@ -8,7 +8,8 @@
     "postbuild": "next-sitemap",
     "start": "next start",
     "lint": "next lint",
-    "import-csv": "npx tsx scripts/import-csv.ts"
+    "import-csv": "npx tsx scripts/import-csv.ts",
+    "test": "npx tsx --test src/lib/rss-filter.test.ts"
   },
   "dependencies": {
     "@vercel/analytics": "^1.6.1",
