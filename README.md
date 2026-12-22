@@ -1,5 +1,7 @@
 # Product Case Studies
 
+**English** | [Español](README.es-ES.md)
+
 A searchable database of product management case studies covering growth, launches, pricing, pivots, and more.
 
 **Live site**: [productcasestudies.com](https://productcasestudies.com)
