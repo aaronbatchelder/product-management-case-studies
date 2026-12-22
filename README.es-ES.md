@@ -1,6 +1,6 @@
-
-
 # Casos de Estudio de Producto
+
+[English](README.md) | **Español**
 
 Una base de datos consultable de casos de estudio de gestión de producto que cubre crecimiento, lanzamientos, precios, pivots y más.
 
