@@ -3830,13 +3830,17 @@
     "slug": "google-is-cooking-inside-deepminds-non-stop-push-to-win-the-frontier",
     "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
     "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
-    "category": "product-launch",
-    "tags": [],
+    "category": "ai-ml-product",
+    "tags": [
+      "ai",
+      "research-to-product",
+      "org-design"
+    ],
     "description": "Listen now | How Google went from “cooked” to releasing the model of the year with Neon",
     "datePublished": "2026-12-15",
     "source": "Lenny's Newsletter",
     "format": "article",
-    "company": "Various",
+    "company": "Google DeepMind",
     "createdAt": "2026-12-22T20:45:45.564Z",
     "access": "free"
   },
@@ -3845,13 +3849,17 @@
     "slug": "how-metaview-hit-90-ai-adoption-company-wide-nick-mayhew",
     "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew",
     "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
-    "category": "product-launch",
-    "tags": [],
+    "category": "change-management",
+    "tags": [
+      "ai-adoption",
+      "internal-tools",
+      "culture"
+    ],
     "description": "Watch now (39 mins) | 🎙️ Nick Mayhew (Metaview) walks through the Claude Code setup, MCP connector, and Slack agent that took his company from sub-20% to 90% AI adoption in under a year",
     "datePublished": "2026-12-09",
     "source": "Lenny's Newsletter",
-    "format": "article",
-    "company": "Various",
+    "format": "podcast",
+    "company": "Metaview",
     "createdAt": "2026-12-22T20:45:45.565Z",
     "access": "free"
   },
@@ -3860,13 +3868,17 @@
     "slug": "how-halter-moves-cattle-with-sound",
     "title": "How Halter moves cattle with sound",
     "url": "https://www.generalist.com/p/how-halter-moves-cattle-with-sound",
-    "category": "platform-strategy",
-    "tags": [],
+    "category": "b2b-product",
+    "tags": [
+      "hardware",
+      "agtech",
+      "company-profile"
+    ],
     "description": "Listen now (66 mins) | A New Zealand dairy kid's plan to make the fence obsolete.",
     "datePublished": "2026-12-08",
     "source": "The Generalist",
     "format": "article",
-    "company": "Various",
+    "company": "Halter",
     "createdAt": "2026-12-22T20:45:45.566Z",
     "access": "free"
   },
@@ -3875,8 +3887,12 @@
     "slug": "how-to-overcharge-customers-without-them-complaining-or-noticing",
     "title": "How to Overcharge Customers Without Them Complaining (or Noticing)",
     "url": "https://builtformars.com/case-studies/tickets",
-    "category": "user-research",
-    "tags": [],
+    "category": "pricing-monetization",
+    "tags": [
+      "drip-pricing",
+      "dark-patterns",
+      "ticketing"
+    ],
     "description": "Train ticket machines hide the cheapest fares, yet 89% of testers said the prices were clear. Here's why bad design can survive good feedback.",
     "datePublished": "2026-12-04",
     "source": "Built for Mars",
@@ -3890,13 +3906,17 @@
     "slug": "why-granolas-lack-of-onboarding-backfires-when-you-test-it",
     "title": "Why Granola's Lack of Onboarding Backfires When You Test It",
     "url": "https://builtformars.com/case-studies/granola",
-    "category": "user-research",
-    "tags": [],
+    "category": "onboarding-activation",
+    "tags": [
+      "onboarding",
+      "ai",
+      "ux-teardown"
+    ],
     "description": "Granola's iOS app skips onboarding and lets you hit record. But your first recording is usually a test, not a meeting. Here are two ways to design for it.",
     "datePublished": "2026-10-05",
     "source": "Built for Mars",
     "format": "article",
-    "company": "Various",
+    "company": "Granola",
     "createdAt": "2026-12-22T20:45:45.566Z",
     "access": "free"
   }
