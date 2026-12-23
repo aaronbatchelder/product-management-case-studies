@@ -121,6 +121,11 @@ export const CATEGORIES: Category[] = [
     name: "Internationalization",
     description: "Global expansion, localization, multi-market",
   },
+  {
+    slug: "change-management",
+    name: "Change Management",
+    description: "Leading org change, new ways of working, getting adoption and buy-in",
+  },
 ];
 
 export const FORMATS: { value: Format; label: string }[] = [
