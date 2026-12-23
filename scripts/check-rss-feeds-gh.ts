@@ -13,6 +13,8 @@ import * as fs from "fs";
 import * as path from "path";
 
 import {
+  guessCategory,
+  guessFormat,
   isRecent,
   matchCaseStudy,
   mergeCandidates,
@@ -73,14 +75,14 @@ function toCaseStudy(item: FeedItem, source: RSSSource): CaseStudy {
     slug: toSlug(item.title),
     title: item.title,
     url: item.link,
-    category: source.category,
+    category: guessCategory(item.title, source.category),
     tags: [],
     description: item.description?.substring(0, 300) ?? "",
     datePublished: (Number.isNaN(published.getTime()) ? now : published)
       .toISOString()
       .split("T")[0],
     source: source.name,
-    format: "article",
+    format: guessFormat(item.title),
     company: "Various",
     createdAt: now.toISOString(),
     access: "free",

@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
-import { isRecent, matchCaseStudy, mergeCandidates, parseFeed } from "./rss-filter";
+import { guessCategory, guessFormat, isRecent, matchCaseStudy, mergeCandidates, parseFeed } from "./rss-filter";
 
 const match = (title: string, description = "", caseStudiesOnly = false) =>
   matchCaseStudy({ title, link: "https://x.test", description }, { caseStudiesOnly });
@@ -77,4 +77,21 @@ test("doesn't bring back entries a maintainer removed from master", () => {
     found: [],
   });
   assert.deepEqual(result.entries.map((e) => e.title), ["candidate"]);
+});
+
+test("guesses a category from the title, else uses the source default", () => {
+  const cases: [string, string][] = [
+    ["How Metaview hit 90% AI adoption company-wide | Nick Mayhew", "change-management"],
+    ["How to Overcharge Customers Without Them Complaining (or Noticing)", "pricing-monetization"],
+    ["Why Granola's Lack of Onboarding Backfires When You Test It", "onboarding-activation"],
+    ["Google is cooking: Inside DeepMind’s non-stop push to win the frontier", "ai-ml-product"],
+    ["How Halter moves cattle with sound", "platform-strategy"],
+  ];
+  for (const [title, want] of cases) assert.equal(guessCategory(title, "platform-strategy"), want, title);
+});
+
+test("spots podcast episodes by the guest name after a pipe", () => {
+  assert.equal(guessFormat("How Metaview hit 90% AI adoption company-wide | Nick Mayhew"), "podcast");
+  assert.equal(guessFormat("How Halter moves cattle with sound"), "article");
+  assert.equal(guessFormat("Pricing | a guide"), "article");
 });
