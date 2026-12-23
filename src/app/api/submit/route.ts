@@ -10,7 +10,7 @@ interface SubmissionRequest {
   notes?: string;
 }
 
-const GITHUB_TOKEN = process.env.GITHUB_TOKEN;
+const GITHUB_TOKEN = process.env.GITHUB_TOKEN?.trim();
 const GITHUB_REPO = "aaronbatchelder/product-management-case-studies";
 
 export async function POST(request: NextRequest) {
