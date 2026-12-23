@@ -167,3 +167,24 @@ export function mergeCandidates<T extends Entry>(input: {
   );
   return { entries, seen: Array.from(seen).sort(), added };
 }
+
+// First match wins, so the more specific topics come first. Anything else keeps
+// the source's default category.
+const CATEGORY_RULES: [string, RegExp][] = [
+  ["change-management", /\b(?:company|org)[- ]wide\b|\btransform(?:ation|ing)\b|\bre-?orgs?\b|\boperating model\b|\bchange management\b|\bbuy-in\b|\bstakeholders?\b/i],
+  ["pricing-monetization", /\bpric(?:e|es|ing)\b|\bovercharg|\bmonetiz|\bfees?\b|\bpaywalls?\b/i],
+  ["onboarding-activation", /\bonboarding\b|\bsign[- ]?ups?\b|\bactivation\b|\bfirst[- ]run\b/i],
+  ["retention-engagement", /\bretention\b|\bchurn\b|\bengagement\b/i],
+  ["ai-ml-product", /\bAI\b|\bLLMs?\b|\bmachine learning\b|\bDeepMind\b|\bOpenAI\b|\bAnthropic\b/],
+];
+
+export function guessCategory(title: string, fallback: string): string {
+  return CATEGORY_RULES.find(([, re]) => re.test(title))?.[0] ?? fallback;
+}
+
+// Lenny's and others title podcast episodes "Topic | Guest Name".
+const PODCAST_TITLE = /\s\|\s[A-Z][\w.'’-]*(?:\s[A-Z][\w.'’-]*){1,3}\s*$/;
+
+export function guessFormat(title: string): "article" | "podcast" {
+  return PODCAST_TITLE.test(title) ? "podcast" : "article";
+}
