@@ -3919,5 +3919,20 @@
     "company": "Granola",
     "createdAt": "2026-12-22T20:45:45.566Z",
     "access": "free"
+  },
+  {
+    "id": "cs-1798128156392-7waoofz",
+    "slug": "how-microsoft-fixed-copilot-and-why-context-beats-smarter-models-jacob-andreou-m",
+    "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
+    "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+    "category": "product-launch",
+    "tags": [],
+    "description": "Watch now (20 mins) | 🎙️ Jacob Andreou (Microsoft) shows how his team turned Copilot around and why context, not smarter models, makes AI useful at work",
+    "datePublished": "2026-12-23",
+    "source": "Lenny's Newsletter",
+    "format": "article",
+    "company": "Various",
+    "createdAt": "2026-12-24T16:02:36.392Z",
+    "access": "free"
   }
 ]
